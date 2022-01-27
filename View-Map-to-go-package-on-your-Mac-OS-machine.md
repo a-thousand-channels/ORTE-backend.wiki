@@ -8,7 +8,7 @@ With Mac OS the steps would be:
 
 * Download the zip archive 📦️
 
-* Open the folder /Library/WebServer/DocumentsInhalt (via Finder > Go to > Go to folder...) 🖥️
+* Open the folder /Library/WebServer/Documents (via Finder > Go to > Go to folder...) 🖥️
 
 * Move the complete contents of the zip archive in to /Library/WebServer/Documents 📥️
 
