@@ -12,11 +12,11 @@ With Mac OS the steps would be:
 
 * Move the complete contents of the zip archive in to /Library/WebServer/Documents 📥️
 
-* Open your terminal to start the webserver 🚀
+* Open your terminal 
 
-* `$ sudo apachectl start`
+* Start the webserver with  `$ sudo apachectl start` 🚀
 
-* After this, visit with your browser (chrome!) the address http://localhost/  🛸
+* After the server started, visit with your browser (chrome!) the address http://localhost/  🛸
 
 * Voilá 💫
 
