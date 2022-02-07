@@ -1,4 +1,4 @@
-Welcome to the ORTE-backend wiki!
+Welcome to the ORTE-Backend Wiki!
 
 Hallo, hier kannst du nachschauen wie du Einträge auf Orte machen kannst! 
 
