@@ -1,0 +1,3 @@
+Wenn Du das ORTE backend öffnest, hast Du auf der linken Seite ein Menü mit der Aufforderung "Select a map…". Mit dem Zeichen '+' kannst Du eine Karte erstellen. Falls du bereits eine Karte erstellt hast, kannst Du über das + weitere Karten hinzufügen.
+
+// When you open the ORTE backend, you have a menu on the left side with the prompt "Select a map...". With the sign '+' you can create a map. If you have already created a map, you can add more maps using the + sign.
