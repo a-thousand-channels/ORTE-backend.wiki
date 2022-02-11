@@ -1,6 +1,6 @@
-🎨 Willkommen im ORTE-Backend-Wiki!
+# 🎨 Willkommen im ORTE-Backend-Wiki!
 
-🔧 Welcome to the ORTE backend Wiki! 
+# 🔧 Welcome to the ORTE backend Wiki! 
 
 Hier stellen wir Informationen zusammen, die die Features vorstellen und erklären, wie Du sie nutzen kannst. 
 Du kannst nachschauen wie du Karten anlegst, Einträge machst oder das Design Deiner Karte bestimmst.
@@ -18,6 +18,6 @@ Have fun mapping 🙂🎊
 
 [[Wie erstelle ich eine Karte?]]
 
-## First steps to create a map
+## 1. First steps to create a map
 
 [[How do I create a map?]]
