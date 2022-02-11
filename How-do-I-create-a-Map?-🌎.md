@@ -9,4 +9,4 @@ There are more options that you can enter and determine. You can also ignore the
 
 ❗️ The title must be filled in, otherwise you will get the error message: can't be blank.
 
-At the end, click on Create Map. 🙂
+At the end, click on Create Map – and the map is created 🙂
