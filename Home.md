@@ -6,7 +6,7 @@ Hier stellen wir Informationen zusammen, die die Features vorstellen und erklär
 Du kannst nachschauen wie du Karten anlegst, Einträge machst oder das Design Deiner Karte bestimmst.
 
 Im Orte backend findest Du unter mehreren Features ein kleines Info-Symbol. 
-Wenn Du auf das 'i' gehst oder mit der Mouse darüber fährst, springt ein Kommentar-Fenster auf, in dem wir die Funktion direkt erklären und wie Du sie nutzen kannst
+Wenn Du auf das 'i' gehst oder mit der Mouse darüber fährst, springt ein Kommentar-Fenster auf, in dem wir die Funktion direkt erklären und wie Du sie nutzen kannst.
 
 Viel Spaß beim Mappen 🙂🎊
 
