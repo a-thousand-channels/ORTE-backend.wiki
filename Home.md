@@ -14,7 +14,10 @@ Here you can look up how to create maps, make entries or determine the design of
 
 Have fun mapping 🙂🎊
 
+## 1. Erste Schritte, eine Karte zu erstellen
 
 [[Wie erstelle ich eine Karte?]]
+
+## First steps to create a map
 
 [[How do I create a map?]]
