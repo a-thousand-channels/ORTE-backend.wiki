@@ -7,11 +7,11 @@ Du kannst nachschauen wie du Karten anlegst, Einträge machst oder das Design De
 
 Viel spaß beim Mappen :)
 
-// English
-In the wiki we put together information that introduces the features and explains how you might use them. 
-Here you can look up how to create maps, make entries or determine the design of your map.
+_// English_
+_In the wiki we put together information that introduces the features and explains how you might use them. _
+_Here you can look up how to create maps, make entries or determine the design of your map._
 
-Have fun mapping :)
+_Have fun mapping :)_
 
 
 [[Wie erstelle ich eine Karte?]]
