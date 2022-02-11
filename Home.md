@@ -18,6 +18,14 @@ Have fun mapping 🙂🎊
 
 [[Wie erstelle ich eine Karte?]]
 
+[[Wie erstelle ich einen Layer]]
+
+[[Wie kann ich einen Ort kartieren?]]
+
 ## 1. First steps to create a map
 
 [[How do I create a map?]]
+
+[[How do I create a layer?]]
+
+[[How can I map a place?]]
