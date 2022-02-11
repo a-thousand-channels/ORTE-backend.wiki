@@ -9,8 +9,8 @@ Viel spaß beim Mappen 🙂🎊
 
 // English
 
-In the wiki we put together information that introduces the features and explains how you might use them.
-Here you can look up how to create maps, make entries or determine the design of your map.
+Here we put together information that introduces the features and explains how you can use them. 
+You can look up how to create maps, make entries or determine the design of your map.
 
 Have fun mapping 🙂🎊
 
