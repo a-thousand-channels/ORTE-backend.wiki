@@ -5,7 +5,7 @@
 Hier stellen wir Informationen zusammen, die die Features vorstellen und erklären, wie Du sie nutzen kannst. 
 Du kannst nachschauen wie du Karten anlegst, Einträge machst oder das Design Deiner Karte bestimmst.
 
-Viel spaß beim Mappen 🙂🎊
+Viel Spaß beim Mappen 🙂🎊
 
 // English
 
@@ -18,14 +18,18 @@ Have fun mapping 🙂🎊
 
 [[Wie erstelle ich eine Karte?]]
 
-[[Wie erstelle ich einen Layer]]
+[[Wie erstelle ich einen Layer?]]
 
 [[Wie kann ich einen Ort kartieren?]]
+
+## 2.Bilder, Audio, Video
 
 ## 1. First steps to create a map
 
 [[How do I create a map?]]
 
 [[How do I create a layer?]]
+
+## 2. Pictures, Audio, Video
 
 [[How can I map a place?]]
