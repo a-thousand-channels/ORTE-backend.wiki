@@ -22,7 +22,7 @@ Have fun mapping 🙂🎊
 
 [[Wie kann ich einen Ort kartieren?]]
 
-## 2.Bilder, Audio, Video
+## 2. Bilder, Audio, Video
 
 ## 1. First steps to create a map
 
@@ -30,6 +30,6 @@ Have fun mapping 🙂🎊
 
 [[How do I create a layer?]]
 
-## 2. Pictures, Audio, Video
-
 [[How can I map a place?]]
+
+## 2. Pictures, Audio, Video
