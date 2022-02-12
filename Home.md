@@ -31,7 +31,7 @@ Have fun mapping 🙂🎊
 
 ## 1. First steps to create a map
 
-[[How do I create a map?]] [[How do I create a map? 🌎]]
+[[How do I create a map? 🌎]]
 
 [[How do I create a layer?]]
 
