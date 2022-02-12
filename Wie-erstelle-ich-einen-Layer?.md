@@ -2,6 +2,8 @@ Du kannst verschiedene Layer für Deine Karte anlegen:
 
 Klicke dazu auf den Balken '+ Create a layer for this map'.
 
+![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/Screenshot%202022-02-12%20at%2015.44.08.jpg?raw=true)
+
 Im Fenster, das jetzt aufspringt, hast Du verschiedene Optionen für Informationen zu dem Layer: Titel, Untertitel, Beschreibung. 
 
 Zusätzlich kannst Du Text für einen Teaser eingeben, wenn der Text in der Beschreibung länger ist. Außerdem kannst Du Credits einfügen, z.B. für Menschen, die Dich unterstützt haben, Angaben zum Copyright oder Förderungen.
