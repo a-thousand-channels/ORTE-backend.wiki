@@ -15,6 +15,8 @@ Im Fenster, das jetzt aufspringt, hast Du verschiedene Optionen für Information
 
 ![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/VideoToGif_GIF%202.GIF?raw=true)
 
+![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/VideoToGif_GIF3.GIF?raw=true)
+
 Zusätzlich kannst Du Text für einen Teaser eingeben, wenn der Text in der Beschreibung länger ist. Außerdem kannst Du Credits einfügen, z.B. für Menschen, die Dich unterstützt haben, Angaben zum Copyright oder Förderungen.
 
 ❗️Wie beim Erstellen der Karte ist es auch beim Erstellen eines Layers notwendig einen Titel einzugeben, sonst bekommst Du eine Fehlermeldung.
