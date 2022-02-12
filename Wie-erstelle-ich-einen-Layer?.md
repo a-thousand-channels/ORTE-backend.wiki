@@ -1,6 +1,6 @@
-Du kannst der Karte Layer hinzufügen. Sie können Deine Karte thematisch, zeitlich, räumlich strukturieren, wenn Du z.B. von verschiedenen Menschen und ihren Geschichten erzählst oder von verschiedenen Zeitebenen, z.B. queerer Subkultur in Deiner Stadt in den 90ern, 2000ern usw.
+### Du kannst der Karte Layer hinzufügen. Sie können Deine Karte thematisch, zeitlich, räumlich strukturieren, wenn Du z.B. von verschiedenen Menschen und ihren Geschichten erzählst oder von verschiedenen Zeitebenen, z.B. queerer Subkultur in Deiner Stadt in den 90ern, 2000ern usw.
 
-um einen Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
+Um einen Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
 
 ---
 
