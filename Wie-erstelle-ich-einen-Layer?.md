@@ -1,6 +1,6 @@
-Du kannst verschiedene Layer für Deine Karte anlegen:
+Du kannst der Karte Layer hinzufügen. Sie können Deine Karte thematisch, zeitlich, räumlich strukturieren, wenn Du z.B. von verschiedenen Menschen und ihren Geschichten erzählst oder von verschiedenen Zeitebenen, z.B. queerer Subkultur in Deiner Stadt in den 90ern, 2000ern usw.
 
-Klicke dazu auf den Balken '+ Create a layer for this map'.
+um einen Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
 
 ![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/Screenshot%202022-02-12%20at%2015.44.08.jpg?raw=true)
 
