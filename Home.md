@@ -21,7 +21,7 @@ Have fun mapping 🙂🎊
 
 ## 1. Erste Schritte, eine Karte zu erstellen
 
-[[Wie erstelle ich eine Karte?]]
+[[Wie erstelle ich eine Karte? 🌎]]
 
 [[Wie erstelle ich einen Layer?]]
 
