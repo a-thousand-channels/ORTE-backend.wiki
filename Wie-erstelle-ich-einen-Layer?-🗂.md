@@ -1,7 +1,8 @@
 > Layer können Deine Karte thematisch, zeitlich, räumlich strukturieren, wenn Du z.B. von verschiedenen Menschen und ihren Geschichten erzählst oder von verschiedenen Zeitebenen, z.B. queerer Subkultur in Deiner Stadt in den 90ern, 2000ern usw.
 
-_❗️Es ist notwendig, für Deine Karte mindestens einen Layer anzulegen. Vorher kannst Du keine Orte / Point of Interests erstellen und weiteres Material – Bilder, Audio, Video – hinzufügen. <br>_
-_Wenn Du für Deine Karte nicht mit mehreren Layern arbeiten möchtest, kann der Layer auch den gleichen Namen wie die Karte haben._
+_❗️Es ist notwendig, für Deine Karte mindestens einen Layer anzulegen. Erst danach kannst Du Orte / Point of Interests erstellen und weiteres Material – Bilder, Audio, Video – hinzufügen._
+
+_❗️Wenn Du für Deine Karte nicht mit mehreren Layern arbeiten möchtest, kann der Layer auch den gleichen Namen wie die Karte haben._
 
 Um einen Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
 
