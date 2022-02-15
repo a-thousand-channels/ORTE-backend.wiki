@@ -9,17 +9,18 @@ Um einen Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
 
 ![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/Screenshot%202022-02-12%20at%2015.44.08.jpg?raw=true)
 
----
-
-Im Fenster, das jetzt aufspringt, hast Du verschiedene Optionen für Informationen zu dem Layer: Titel, Untertitel, Beschreibung. 
+--- 
 
 ![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/VideoToGif_GIF3.GIF?raw=true)
 
+---
+
+Im Fenster, das jetzt aufspringt, hast Du verschiedene Optionen für Informationen zu dem Layer: Titel, Untertitel, Beschreibung. <br>
 Zusätzlich kannst Du Text für einen Teaser eingeben, wenn der Text in der Beschreibung länger ist. Außerdem kannst Du Credits einfügen, z.B. für Menschen, die Dich unterstützt haben, Angaben zum Copyright oder Förderungen.
 
-❗️Wie beim Erstellen der Karte ist es auch beim Erstellen eines Layers notwendig einen Titel einzugeben, sonst bekommst Du eine Fehlermeldung.
+_❗️Wie beim Erstellen der Karte ist es auch beim Erstellen eines Layers notwendig einen Titel einzugeben, sonst bekommst Du eine Fehlermeldung._
 
-❗️Auch hier hast Du wieder die Möglichkeit über den Publish Button den Layer auf der Karte unsichtbar zu halten oder zu veröffentlichen.
+_❗️Auch hier hast Du wieder die Möglichkeit über den Publish Button den Layer auf der Karte unsichtbar zu halten oder zu veröffentlichen._
 
 Unter den Textfeldern auf der rechten Seite gibt es Optionen Bilder einzufügen:
 * Image
@@ -28,7 +29,7 @@ Unter den Textfeldern auf der rechten Seite gibt es Optionen Bilder einzufügen:
 
 Wie Du Bilder einfügst, erklären wir unter 2. Bilder, Audio, Video.
 
-❗️Zu den Funktionen auf der linken Seite "Remove Exif Data" und "Rasterize Images" siehe unter Privacy Features.
+_❗️Zu den Funktionen auf der linken Seite "Remove Exif Data" und "Rasterize Images" siehe unter Privacy Features._
 
 Weitere Features, die wir später vorstellen, sind:
 * Predifened Basemaps
@@ -39,7 +40,7 @@ Weitere Features, die wir später vorstellen, sind:
 * Sorting
 * Mapcenter
 
-❗️Mit PREVIEW kannst Du Dir jetzt schon anschauen, 
+❗️Mit PREVIEW kannst Du Dir jetzt schon anschauen, wie es aussieht.
 
 Am Ende klickst Du auf 'Create Layer'! 
-Danach kannst Du anfangen, die ersten Orte auf der Karte einzutragen ;)
+Danach kannst Du anfangen, die ersten Orte auf der Karte einzutragen 🙂
