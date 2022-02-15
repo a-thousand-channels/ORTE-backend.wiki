@@ -37,7 +37,7 @@ _❗️Tip: Keep it simple for the moment! You can always edit the layer and the
 _And we all know: Less can sometimes be more ;)_
 
 Other features we will introduce later are:
-*Submissions
+* Submissions
 * Predifened Basemaps
 * Basemap Url
 * Basemap Attribution
