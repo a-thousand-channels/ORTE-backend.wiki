@@ -9,8 +9,6 @@ Um einen Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
 
 ![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/Screenshot%202022-02-12%20at%2015.44.08.jpg?raw=true)
 
-<img src="https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/Screenshot%202022-02-12%20at%2015.44.08.jpg?raw=true" width="600">
-
 ---
 
 Im Fenster, das jetzt aufspringt, hast Du verschiedene Optionen für Informationen zu dem Layer: Titel, Untertitel, Beschreibung. 
