@@ -4,10 +4,43 @@ _❗️It is necessary to create at least one layer for your map. Only then can 
 
 _❗️If you do not want to work with several layers for your map, the layer can also have the same name as the map._
 
-To create a layer, click on the bar '+ Create a layer for this map'.
+To create a first layer, click on the bar '+ Create a layer for this map'.
+To add more layers, just click on the '+' sign on the right.
+
+---
+
+![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/Screenshot%202022-02-12%20at%2015.44.08.jpg?raw=true)
+
+--- 
 
 In the window that pops up now you have different options for information about the layer: title, subtitle, description. 
 
 In addition, you can enter text for a teaser if the text in the description is longer. You can also insert credits, e.g. for people who have supported you, information about copyright or funding.
 
-❗️As when creating the map, it is also necessary to enter a title when creating a layer, otherwise you will get an error message.
+_❗️As when creating the map, it is also necessary to enter a title when creating a layer, otherwise you will get an error message._
+
+_❗️Again, you have the option of using the Publish button to keep the layer on the map invisible or to publish it._
+
+Below the text fields on the right side there are options to insert images:
+* Image
+* Background Image
+* Favicon Image
+
+How to insert images is explained under 2. images, audio, video.
+
+_❗️For the functions on the left "Remove Exif Data" and "Rasterize Images" see Privacy Features._
+
+Other features we will introduce later are:
+* Predifened Basemaps
+* Baemap Url
+* Baemap Attribution
+* Bacground Color
+* Tooltip
+* Sorting
+* Mapcenter
+
+With PREVIEW you can already see what it looks like.
+
+At the end click on 'Create Layer'! 
+After that you can start to add the first places on the map 🙂
+
