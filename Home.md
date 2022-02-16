@@ -25,7 +25,7 @@ Have fun mapping 🙂🎊
 
 [[Wie erstelle ich eine Karte? 🌎]]
 
-[[Wie erstelle ich einen Layer?]]
+[[Wie erstelle ich einen Layer? 🗂]]
 
 [[Wie kann ich einen Ort kartieren?]]
 
@@ -35,7 +35,7 @@ Have fun mapping 🙂🎊
 
 [[How do I create a map? 🌎]]
 
-[[How do I create a layer?]]
+[[How do I create a layer? 📂]]
 
 [[How can I map a place?]]
 
