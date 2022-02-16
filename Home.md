@@ -2,8 +2,7 @@
 
 # 🔧 Welcome to the ORTE backend Wiki! 
 
-**// Deutsch**
-
+### // Deutsch
 Hier stellen wir Informationen zusammen, die die Features vorstellen und erklären, wie Du sie nutzen kannst. 
 Du kannst nachschauen wie du Karten anlegst, Einträge machst oder das Design Deiner Karte bestimmst.
 
@@ -12,7 +11,7 @@ Wenn Du auf das 'i' gehst oder mit der Mouse darüber fährst, springt ein Komme
 
 Viel Spaß beim Mappen 🙂🎊
 
-**// English**
+### // English
 
 Here we put together information that introduces the features and explains how you can use them. 
 You can look up how to create maps, make entries or determine the design of your map.
