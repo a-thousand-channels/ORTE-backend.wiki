@@ -4,15 +4,12 @@ _❗️Es ist notwendig, für Deine Karte mindestens einen Layer anzulegen. Erst
 
 _❗️Wenn Du für Deine Karte nicht mit mehreren Layern arbeiten möchtest, kann der Layer auch den gleichen Namen wie die Karte haben._
 
-Um einen Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
+Um einen ersten Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
+Um weitere Layer anzulegen, musst Du nur noch rechts auf das '+' Zeichen gehen.
 
 ---
 
 ![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/Screenshot%202022-02-12%20at%2015.44.08.jpg?raw=true)
-
---- 
-
-![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/VideoToGif_GIF3.GIF?raw=true)
 
 ---
 
@@ -41,7 +38,16 @@ Weitere Features, die wir später vorstellen, sind:
 * Sorting
 * Mapcenter
 
-❗️Mit PREVIEW kannst Du Dir jetzt schon anschauen, wie es aussieht.
+❗️Weitere Features, die wir später vorstellen, sind:
+* Predifened Basemaps
+* Baemap Url
+* Baemap Attribution
+* Bacground Color
+* Tooltip
+* Sorting
+* Mapcenter
+
+Mit PREVIEW kannst Du Dir jetzt schon anschauen, wie es aussieht.
 
 Am Ende klickst Du auf 'Create Layer'! 
 Danach kannst Du anfangen, die ersten Orte auf der Karte einzutragen 🙂
