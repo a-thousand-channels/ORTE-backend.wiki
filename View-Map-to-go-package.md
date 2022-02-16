@@ -1,8 +1,10 @@
+# View your map locally
 
 Once you have grabbed your Map to go package from the ORTE Backend, you can deploy the static pages in the package to a webserver.
-To inspect the map, you could that also on your computer. 
 
+🌺 _To inspect the map, you could that also on your computer._
 
+## View on your Mac OS computer
 
 With Mac OS the steps would be:
 
