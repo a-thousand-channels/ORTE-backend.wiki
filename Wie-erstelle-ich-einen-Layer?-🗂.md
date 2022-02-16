@@ -31,18 +31,9 @@ _❗️Zu den Funktionen auf der linken Seite "Remove Exif Data" und "Rasterize 
 
 Weitere Features, die wir später vorstellen, sind:
 * Predifened Basemaps
-* Baemap Url
-* Baemap Attribution
-* Bacground Color
-* Tooltip
-* Sorting
-* Mapcenter
-
-❗️Weitere Features, die wir später vorstellen, sind:
-* Predifened Basemaps
-* Baemap Url
-* Baemap Attribution
-* Bacground Color
+* Basemap Url
+* Basemap Attribution
+* Background Color
 * Tooltip
 * Sorting
 * Mapcenter
