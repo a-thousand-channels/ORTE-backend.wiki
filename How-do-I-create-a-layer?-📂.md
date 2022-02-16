@@ -35,7 +35,7 @@ On the right-hand side, other colours are suggested as alternatives from which y
 
 _❗️You can also determine the colour yourself by entering a colour code._
 
-> 🌸Tip: Keep it simple for the moment! You can always edit the layer and the look later. We give you several options so that you can take your map with you in an individual design. You can decide which functions you want to use - and how to use them - according to your interests and skills.<br>
+> 🌸 Tip: Keep it simple for the moment! You can always edit the layer and the look later. We give you several options so that you can take your map with you in an individual design. You can decide which functions you want to use - and how to use them - according to your interests and skills.<br>
 > And we all know: Less can sometimes be more ;)
 
 Other features we will introduce later are:
