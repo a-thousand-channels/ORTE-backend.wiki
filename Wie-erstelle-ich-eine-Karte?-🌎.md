@@ -1,4 +1,5 @@
-Wenn Du ORTE backend öffnest, hast Du auf der linken Seite ein Menü mit der Aufforderung "Select a map…". Mit dem Zeichen '+' kannst Du eine Karte erstellen. Falls du bereits eine Karte erstellt hast, kannst Du über das '+' weitere Karten hinzufügen.
+Wenn Du ORTE backend öffnest, hast Du auf der linken Seite ein Menü mit der Aufforderung "Select a map…". Mit dem Zeichen '+' kannst Du eine Karte erstellen. <br>
+Falls du bereits eine Karte erstellt hast, kannst Du über das '+' weitere Karten hinzufügen.
 
 Ein Fenster wird geöffnet, in dem Du Informationen zu Deiner Karte eingeben kannst: Einen Titel, einen Untertitel und eine Beschreibung, was auf Deiner Karte zu sehen ist oder andere zusätzliche Informationen.
 
