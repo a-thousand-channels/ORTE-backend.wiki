@@ -12,8 +12,8 @@ With Mac OS the steps would be:
 
 * Move the complete contents of the zip archive in to /Library/WebServer/Documents 📥️
 
-* Open your terminal 
-
+* Open your terminal 🖥️
+ 
 * Start the webserver with  `$ sudo apachectl start` 🚀
 
 * After the server started, visit with your browser (chrome!) the address http://localhost/  🛸
