@@ -30,6 +30,7 @@ Wie Du Bilder einfügst, erklären wir unter 2. Bilder, Audio, Video.
 _❗️Zu den Funktionen auf der linken Seite "Remove Exif Data" und "Rasterize Images" siehe unter Privacy Features._
 
 Weitere Features, die wir später vorstellen, sind:
+* Submissions
 * Predifened Basemaps
 * Basemap Url
 * Basemap Attribution
