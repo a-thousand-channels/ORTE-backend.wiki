@@ -30,11 +30,11 @@ Wie Du Bilder einfügst, erklären wir unter 2. Bilder, Audio, Video.
 _❗️Zu den Funktionen auf der linken Seite "Remove Exif Data" und "Rasterize Images" siehe unter Privacy Features._
 
 Dir wird automatisch eine Farbe – 'Marker Color' – zugewiesen. Mit dieser werden die Orte angezeigt, die Du erstellst. <br>
-Auf der rechten Seite werden Dir als Alternative andere Farben vorgeschlagen, aus denen Du wählen kannst. <br>
+Auf der rechten Seite werden Dir als Alternative andere Farben vorgeschlagen, aus denen Du wählen kannst. Die Farben generieren sich zufällig. <br>
 
-_❗️Du kannst die Farbe aber auch selbst bestimmen, in dem Du einen Color Code eingibst._
+_❗️Du kannst die Farbe aber auch selbst bestimmen, in dem Du einen Hex Color Code eingibst._
 
-Weitere Features, die wir später vorstellen, sind:
+🔜 Weitere Features, die wir später vorstellen, sind:
 * Submissions
 * Predifened Basemaps
 * Basemap Url
