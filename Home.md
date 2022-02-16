@@ -29,7 +29,7 @@ Have fun mapping 🙂🎊
 
 [[Wie kann ich einen Ort kartieren?]]
 
-## 2. Bilder, Audio, Video
+## 📷🎙🎥 2. Bilder, Audio, Video
 
 ## 1. First steps to create a map
 
