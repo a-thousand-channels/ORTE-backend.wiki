@@ -30,8 +30,10 @@ How to insert images is explained under 2. images, audio, video.
 
 _❗️For the functions on the left "Remove Exif Data" and "Rasterize Images" see Privacy Features._
 
-Marker Color
-Select an alternate color: tbc
+You are automatically assigned a colour - 'Marker Color'. The places you create are displayed with this colour. <br>
+On the right-hand side, other colours are suggested as alternatives from which you can choose. 
+
+_❗️You can also determine the colour yourself by entering a colour code._
 
 _❗️Tip: Keep it simple for the moment! You can always edit the layer and the look later. We give you several options so that you can take your map with you in an individual design. You can decide which functions you want to use - and how to use them - according to your interests and skills.<br>_
 _And we all know: Less can sometimes be more ;)_
