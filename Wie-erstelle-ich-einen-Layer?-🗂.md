@@ -5,6 +5,13 @@ _❗️Es ist notwendig, für Deine Karte mindestens einen Layer anzulegen. Erst
 _❗️Wenn Du für Deine Karte nicht mit mehreren Layern arbeiten möchtest, kann der Layer auch den gleichen Namen wie die Karte haben._
 
 Um einen ersten Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
+
+---
+
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/main/wiki/layer/Bildschirmfoto%202022-02-16%20um%2019.13.57.png)
+
+---
+
 Um weitere Layer anzulegen, musst Du nur noch rechts auf das '+' Zeichen gehen.
 
 ---
