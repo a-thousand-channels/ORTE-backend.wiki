@@ -27,6 +27,10 @@ _❗️Wie beim Erstellen der Karte ist es auch beim Erstellen eines Layers notw
 
 _❗️Auch hier hast Du wieder die Möglichkeit über den Publish Button den Layer auf der Karte unsichtbar zu halten oder zu veröffentlichen._
 
+---
+
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/main/wiki/Bildschirmfoto%202022-02-24%20um%2018.49.40.png)
+
 Unter den Textfeldern auf der rechten Seite gibt es Optionen Bilder einzufügen:
 * Image
 * Background Image
