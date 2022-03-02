@@ -5,7 +5,7 @@
 ### // Deutsch
 
 Bevor Du eine eigene Karte erstellen kannst, brauchst Du einen Log-In für Orte backend.<br>
-Du kannst uns über [E-Mail](hello@a-thousand-channels.xyz), [Github](https://github.com/a-thousand-channels/), [Element](https://matrix.to/#/#a-thousand-channels:matrix.org) und Twitter erreichen.<br>
+Du kannst uns über [E-Mail](mailto:hello@a-thousand-channels.xyz), [Github](https://github.com/a-thousand-channels/), [Element](https://matrix.to/#/#a-thousand-channels:matrix.org) und Twitter erreichen.<br>
 Melde Dich bei uns mit Deiner Idee. Gemeinsam klären wir, was Du für Deine Karte brauchst.
 
 Hier stellen wir Informationen zusammen, die die Features im Backend vorstellen und erklären, wie Du sie nutzen kannst. 
@@ -19,7 +19,7 @@ Viel Spaß beim Mappen 🙂🎊
 ### // English
 
 Before you can create your own map, you need a log in for ORTE backend.<br>
-You can reach us via [E-Mail](hello@a-thousand-channels.xyz), [Github](https://github.com/a-thousand-channels/), [Element](https://matrix.to/#/#a-thousand-channels:matrix.org) and Twitter.<br>
+You can reach us via [email](mailto:hello@a-thousand-channels.xyz), [Github](https://github.com/a-thousand-channels/), [Element](https://matrix.to/#/#a-thousand-channels:matrix.org) and Twitter.<br>
 Contact us with your idea. Together we will clarify what you need for your map.
 
 Here we put together information that introduces the features and explains how you can use them. 
