@@ -37,7 +37,13 @@ Have fun mapping 🙂🎊
 
 [[Wie kann ich einen Ort kartieren?]]
 
-## 📷🎙🎥 2. Bilder, Audio, Video
+## 2. Bilder, Audio, Video
+
+[[Wie kann ich Bilder hinzufügen? 📷]]
+
+[[Wie kann ich Audio hinzufügen? 🎙]]
+
+[[Wie kann ich Video hinzufügen? 🎥]]
 
 ## 1. First steps to create a map
 
@@ -48,3 +54,9 @@ Have fun mapping 🙂🎊
 [[How can I map a place?]]
 
 ## 2. Pictures, Audio, Video
+
+[[How can I add images? 📷]]
+
+[[How can I add audio? 🎙]]
+
+[[How can I add video? 🎥]]
