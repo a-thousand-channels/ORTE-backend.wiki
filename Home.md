@@ -3,7 +3,12 @@
 # 🔧 Welcome to the ORTE backend Wiki! 
 
 ### // Deutsch
-Hier stellen wir Informationen zusammen, die die Features vorstellen und erklären, wie Du sie nutzen kannst. 
+
+Bevor Du eine eigene Karte erstellen kannst, brauchst Du einen Log-In für Orte backend.<br>
+Du kannst uns über E-Mail, Github, Element und Twitter erreichen.<br>
+Melde Dich bei uns mit Deiner Idee. Gemeinsam klären wir, was Du für Deine Karte brauchst.
+
+Hier stellen wir Informationen zusammen, die die Features im Backend vorstellen und erklären, wie Du sie nutzen kannst. 
 Du kannst nachschauen wie du Karten anlegst, Einträge machst oder das Design Deiner Karte bestimmst.
 
 Im Orte backend findest Du unter mehreren Features ein kleines Info-Symbol. 
@@ -12,6 +17,10 @@ Wenn Du auf das 'i' gehst oder mit der Mouse darüber fährst, springt ein Komme
 Viel Spaß beim Mappen 🙂🎊
 
 ### // English
+
+Before you can create your own map, you need a log in for ORTE backend.<br>
+You can reach us via email, Github, Element and Twitter.<br>
+Contact us with your idea. Together we will clarify what you need for your map.
 
 Here we put together information that introduces the features and explains how you can use them. 
 You can look up how to create maps, make entries or determine the design of your map.
