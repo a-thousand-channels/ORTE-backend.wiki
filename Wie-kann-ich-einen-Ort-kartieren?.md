@@ -8,5 +8,5 @@ Es gibt verschiedene Optionen, wie Du Orte und Points of Interest (PoI) finden u
 
 Du gibst in das Blanko-Feld den Ort und die Adresse ein und klickst dann auf die Suchfunktion.
 
-❗️_Idealerweise wird der Ort, den Du anlegen möchtest, darüber gefunden. Manchmal werden Dir mehrerer Ergebnisse angezeigt, aus denen Du dann wählen  musst, um den Ort zu kartieren._
+❗️ _Idealerweise wird der Ort, den Du anlegen möchtest, darüber gefunden. Manchmal werden Dir mehrerer Ergebnisse angezeigt, aus denen Du dann wählen  musst, um den Ort zu kartieren._
 _Je genauer Du den Ort über die Adresse – Straße, Hausnummer, Postleitzahl, Stadt – suchen kannst, desto exakter ist (in der Regel ;) das Ergebnis._
