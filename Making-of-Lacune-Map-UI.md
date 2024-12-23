@@ -1,10 +1,12 @@
- November 2024
+November 2024
 
-# Making of Lacune Map UI
+# Making of: Über das UI-Design der [Lacune Karte](https://lacune-map.de/)
 
-Aus dem „Queer narrative, mapped“ Projekt heraus haben wir eine Mapping-Plattform entwickelt, mit der Idee, eine einfache Möglichkeit anzubieten mit der digitale Karten erstellt werden können, um unterrepräsentierte queere Spuren, Orte und Erinnerungen dokumentieren und sichtbar machen zu können. Wir sehen diese Form auch als ein Experiment, was mit der räumlichen Visualisierung durch Karten möglich ist und was nicht. 
+Unsere Plattform _A Thousand Channels_ ist aus dem „Queer narrative, mapped“ Projekt entstnaden. Wir haben, basierend auf der Open Source Software [ORTE](https://github.com/a-thousand-channels/ORTE-backend/) eine Mapping-Plattform entwickelt, mit der Idee, eine einfache Möglichkeit anzubieten mit der digitale Karten erstellt werden können, um unterrepräsentierte queere Spuren, Orte und Erinnerungen dokumentieren und sichtbar machen zu können. Wir sehen diese Form als Forschungsansatz, um herauszufinden was aus zivilgesellschaftlicher mit der räumlichen Visualisierung durch antagonistische Karten möglich ist. 
 
-Jedes Mapping bringt spezifische Fragen und ästhetische wie technische Herausforderungen mit sich, die jeweils auch unsere Plattformen bereichern und erweitern.
+Bei der Lacune Karte haben wir der Initiatorin, Heike Schader, unsere Plattform zur Verfügung gestellt, und den Prozess des Mappings begleitet. Dabei haben wir eine spezifische digitale Karte gestaltet und realisiert.
+
+Jedes Mapping-Projekt bringt spezifische, ästhetische wie technische Herausforderungen mit sich, idealerweise können wir die Erkenntnisse daraus nutzen, um unsere Platform zu erweitern.
 
 ## Zeitleiste
 
