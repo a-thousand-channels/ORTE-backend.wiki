@@ -1,0 +1,1 @@
+Hier beschreiben wir in den nächsten Wochen, wie Ihr Geodaten, Orte und Adressen aus einer Tabelle ins ORTE Backend importieren könnt.
