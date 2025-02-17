@@ -45,6 +45,8 @@ Have fun mapping 🙂🎊
 
 [[Wie kann ich Video hinzufügen? 🎥]]
 
+[[## 3. Daten importieren]]
+
 ## 1. First steps to create a map
 
 [[How do I create a map? 🌎]]
