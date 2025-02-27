@@ -45,9 +45,11 @@ Have fun mapping 🙂🎊
 
 [[Wie kann ich Video hinzufügen? 🎥]]
 
-## 3. Importieren
+## 3. Importieren + Exportieren
 
 [[Geo-Daten importieren]]
+
+[[Daten exportieren]]
 
 ## 1. First steps to create a map
 
