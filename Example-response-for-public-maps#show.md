@@ -1,4 +1,4 @@
-"map": {
+{"map": {
         "id": 9,
         "title": "Public parks and greens in Hamburg West",
         "subtitle": "A sample dataset of public parks in Hamburg West",
