@@ -1,7 +1,4 @@
-Here's the JSON formatted for a wiki using Markdown. I'll wrap it in a code block and ensure proper indentation:
-
 ````markdown
-```json
 {
    "map": {
         "id": 9,
@@ -106,4 +103,3 @@ Here's the JSON formatted for a wiki using Markdown. I'll wrap it in a code bloc
     }
 }
 ```
-````
