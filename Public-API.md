@@ -1,6 +1,21 @@
 # Public API 
 
-(tbd.)
+The public API endpoints of ORTE-backend are built to provide data to custom applications (clients).
+Currently there are 4 endpoints available without any authentication, all of accessible them via GET requests.
+
+### GET  /public/maps/:id
+
+The maps#show endpoint returns JSON data for a published map, its associated layers and the places on those layers with their associated data.
+
+The :id param can be the numeric ID or the slug of the map. If no published map with that ID or slug exists, a 403 Forbidden error with message "Map not accessible" is returned. If the map has published layers, those are part of the response with their associated images and all the places that are marked as published with their associated objects (i.e. images, audio attachments, annotations and relations between places). For an example response, see [maps#show]()
+
+
+### GET /public/maps/:id/allplaces
+
+### GET /public/maps/:map_id/layers/:id
+
+### GET /public/maps/:map_id/layers/:layer_id/places/:id
+
 
 ## Tags
 
