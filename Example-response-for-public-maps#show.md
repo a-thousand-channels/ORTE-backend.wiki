@@ -54,6 +54,10 @@
                         "icon_name": "",
                         "lat": "53.56061290912902",
                         "lon": "9.937992095947266",
+                        "tags": [
+                            "Sonne",
+                            "Sterne"
+                        ],
                         "annotations": [],
                         "images": [
                             {
