@@ -18,6 +18,17 @@ For an example response, see [maps#show](https://github.com/a-thousand-channels/
 
 ### GET /public/maps/:id/allplaces
 
+The maps#allplaces endpoint returns JSON data for a published map with all the published places on any published with their associated data.
+
+The :id param can be the numeric ID or the slug of the map. 
+
+If no published map with that ID or slug exists, a 403 Forbidden error with message "Map not accessible" is returned. 
+
+In difference to the show action, allplaces returns all places of a map in an array, which is not organized by layer.
+
+For an example response, see [maps#allplaces](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-maps%23allplaces).
+
+
 ### GET /public/maps/:map_id/layers/:id
 
 ### GET /public/maps/:map_id/layers/:layer_id/places/:id
