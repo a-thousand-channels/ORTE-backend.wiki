@@ -18,25 +18,22 @@ For an example response, see [maps#show](https://github.com/a-thousand-channels/
 
 ### GET /public/maps/:id/allplaces
 
-The maps#allplaces endpoint returns JSON data for a published map with all the published places on any published with their associated data.
-
-The :id param can be the numeric ID or the slug of the map. 
-
-If no published map with that ID or slug exists, a 403 Forbidden error with message "Map not accessible" is returned. 
+The maps#allplaces endpoint returns JSON data for a published map with all the published places on any published with their associated data, specified by slug or id (or 403 if there is no match)
 
 In difference to the show action, allplaces returns all places of a map in an array, which is not organized by layer.
 
 For an example response, see [maps#allplaces](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-maps%23allplaces).
 
-
 ### GET /public/maps/:map_id/layers/:id
 
-Similar to the previously described, the layer#show endpoint returns all published places with their associated objects for a published layer, specified by slug or id (or 403 if there is no match)
+Similar to the previously described, the layers#show endpoint returns all published places with their associated objects for a published layer, specified by slug or numeric id (or 403 if there is no match for the layer's id or slug).
 
-For an example response, see [maps#allplaces](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-layers%23show).
+For an example response, see [layers#show](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-layers%23show).
 
 ### GET /public/maps/:map_id/layers/:layer_id/places/:id
 
+The places#show endpoint returns the data for one specified place (without any associated objects). The places can be retrieved by numeric id only, and a 403 is returned if no published place exists for that ID.
+For an example response, see [maps#allplaces](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-places%23show).
 
 ## Tags
 
