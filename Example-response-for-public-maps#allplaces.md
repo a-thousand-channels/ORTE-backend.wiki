@@ -53,6 +53,21 @@
                         "image_linktag": "<img src=\"http://some-long-link/birds.jpg\" title=\"Birds\">",
                         "image_url": "http://some-long-link/birds.jpg"
                     }
+                ],
+                "relations": [
+                    {
+                        "id": 6,
+                        "from": {
+                            "id": 328,
+                            "lat": "0",
+                            "lon": "0"
+                        },
+                        "to": {
+                            "id": 329,
+                            "lat": "0",
+                            "lon": "0"
+                        }
+                    }
                 ]
             }
         ]
