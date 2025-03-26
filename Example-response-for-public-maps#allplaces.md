@@ -52,8 +52,9 @@
                         "sorting": 3,
                         "image_linktag": "<img src=\"http://some-long-link/birds.jpg\" title=\"Birds\">",
                         "image_url": "http://some-long-link/birds.jpg"
-                    }]
- }
+                    }
+                ]
+            }
         ]
     }
 }
