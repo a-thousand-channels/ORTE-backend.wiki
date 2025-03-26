@@ -77,22 +77,23 @@
             }
         ],
         "places_with_relations": [
-               {
-                   "relations": [
-                      {
-                           "id": 37,
-                           "from": {
-                               "id": 24,
-                               "lat": "0",
-                               "lon": "0"
-                           },
-                           "to": {
-                               "id": 329,
-                               "lat": "0",
-                               "lon": "0"
-                           }
-                }                                
-        ]
-    }
+             {
+                 "relations": [
+                    {
+                         "id": 37,
+                         "from": {
+                             "id": 24,
+                             "lat": "0",
+                             "lon": "0"
+                         },
+                         "to": {
+                             "id": 329,
+                             "lat": "0",
+                             "lon": "0"
+                      }
+               }                                
+         ]
+     }
 }
+
 ```
