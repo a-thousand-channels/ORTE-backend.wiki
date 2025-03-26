@@ -1,4 +1,4 @@
-# Public API 
+## Available endpoints
 
 The public API endpoints of ORTE-backend are built to provide data to custom applications (clients).
 Currently there are 5 endpoints available without any authentication, all of accessible them via GET requests.
