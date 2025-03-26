@@ -33,6 +33,8 @@ Similar to the previously described, the layers#show endpoint returns all publis
 
 For an example response, see [layers#show](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-layers%23show).
 
+**layers#show** is also available as geojson and zip format.
+
 ### places#show
 **GET /public/maps/:map_id/layers/:layer_id/places/:id**
 
