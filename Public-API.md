@@ -3,6 +3,10 @@
 The public API endpoints of ORTE-backend are built to provide data to custom applications (clients).
 Currently there are 5 endpoints available without any authentication, all of accessible them via GET requests.
 
+
+***
+
+
 ### maps#show
 **GET  /public/maps/:id**
 
@@ -16,6 +20,8 @@ If the map has published layers, those are part of the response with their assoc
 
 For an example response, see [maps#show](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-maps%23show).
 
+***
+
 
 ### maps#allplaces
 **GET /public/maps/:id/allplaces**
@@ -26,6 +32,10 @@ In difference to the show action, allplaces returns all places of a map in an ar
 
 For an example response, see [maps#allplaces](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-maps%23allplaces).
 
+
+***
+
+
 ### layers#show
 **GET /public/maps/:map_id/layers/:id**
 
@@ -34,6 +44,10 @@ Similar to the previously described, the layers#show endpoint returns all publis
 For an example response, see [layers#show](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-layers%23show).
 
 **layers#show** is also available as geojson and zip format.
+
+
+***
+
 
 ### places#show
 **GET /public/maps/:map_id/layers/:layer_id/places/:id**
@@ -49,6 +63,10 @@ The tags#index endpoint returns an alphabetically sorted array of tag objects fo
 If no published map exists for the required id or slug, a 403 forbidden is returned.
 
 For an example response, see [tags#index](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-tags%23index).
+
+
+***
+
 
 ## Filtering by tags
 
