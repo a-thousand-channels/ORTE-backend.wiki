@@ -38,7 +38,7 @@
                 "sources": null,
                 "link": "",
                 "imagelink": null,
-                "imagelink2": "http://127.0.0.1:3000/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBhZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--7742e1c405e544da13cea8d5a40d02f85f6544e0/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRERnd01IZzRNREFHT3daVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--536417c5b3b2844538a88b7aacad3d61ff91ccd9/baby-owl.jpg",
+                "imagelink2": "http://some-long-link/baby-owl.jpg",
                 "audiolink": "",
                 "published": true,
                 "date_with_qualifier": null,
@@ -61,45 +61,6 @@
                 "annotations": [],
                 "images": [
                     {
-                        "id": 4,
-                        "title": "Birds",
-                        "source": "",
-                        "creator": "",
-                        "alt": "",
-                        "sorting": 3,
-                        "image_linktag": "<img src=\"http://127.0.0.1:3000/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBiUT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--05e59af2c00a99e7399e66a1c06764fdee86131d/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRERnd01IZzRNREFHT3daVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--536417c5b3b2844538a88b7aacad3d61ff91ccd9/birds.jpg\" title=\"Birds\">",
-                        "image_url": "http://127.0.0.1:3000/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBiUT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--05e59af2c00a99e7399e66a1c06764fdee86131d/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRERnd01IZzRNREFHT3daVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--536417c5b3b2844538a88b7aacad3d61ff91ccd9/birds.jpg",
-                        "image_path": "/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBiUT09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--05e59af2c00a99e7399e66a1c06764fdee86131d/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRERnd01IZzRNREFHT3daVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--536417c5b3b2844538a88b7aacad3d61ff91ccd9/birds.jpg",
-                        "image_filename": "birds.jpg",
-                        "image_on_disk": "/storage/va/ri/variants/so22qpc8rmlvw3cmk8j45l8ho24v/e1242d5284d47cbd85e182e7ca2875a74d9b2432a965fe66ac08d2f9f713110e"
-                    },
-                    {
-                        "id": 1,
-                        "title": "Eule",
-                        "source": "",
-                        "creator": "",
-                        "alt": "",
-                        "sorting": null,
-                        "image_linktag": "<img src=\"http://127.0.0.1:3000/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBhZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--7742e1c405e544da13cea8d5a40d02f85f6544e0/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRERnd01IZzRNREFHT3daVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--536417c5b3b2844538a88b7aacad3d61ff91ccd9/baby-owl.jpg\" title=\"Eule\">",
-                        "image_url": "http://127.0.0.1:3000/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBhZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--7742e1c405e544da13cea8d5a40d02f85f6544e0/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRERnd01IZzRNREFHT3daVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--536417c5b3b2844538a88b7aacad3d61ff91ccd9/baby-owl.jpg",
-                        "image_path": "/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBhZz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--7742e1c405e544da13cea8d5a40d02f85f6544e0/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRERnd01IZzRNREFHT3daVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--536417c5b3b2844538a88b7aacad3d61ff91ccd9/baby-owl.jpg",
-                        "image_filename": "baby-owl.jpg",
-                        "image_on_disk": "/storage/va/ri/variants/xx06doma8ldtmc3azit57qdb3uvq/e1242d5284d47cbd85e182e7ca2875a74d9b2432a965fe66ac08d2f9f713110e"
-                    },
-                    {
-                        "id": 2,
-                        "title": "Otter",
-                        "source": "",
-                        "creator": "",
-                        "alt": "",
-                        "sorting": null,
-                        "image_linktag": "<img src=\"http://127.0.0.1:3000/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBhdz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--cec9bc0d09f100c73f1451f079df30903f1832d8/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRERnd01IZzRNREFHT3daVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--536417c5b3b2844538a88b7aacad3d61ff91ccd9/animal-baby-otter.jpg\" title=\"Otter\">",
-                        "image_url": "http://127.0.0.1:3000/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBhdz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--cec9bc0d09f100c73f1451f079df30903f1832d8/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRERnd01IZzRNREFHT3daVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--536417c5b3b2844538a88b7aacad3d61ff91ccd9/animal-baby-otter.jpg",
-                        "image_path": "/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBhdz09IiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--cec9bc0d09f100c73f1451f079df30903f1832d8/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJYW5CbkJqb0dSVlE2QzNKbGMybDZaVWtpRERnd01IZzRNREFHT3daVSIsImV4cCI6bnVsbCwicHVyIjoidmFyaWF0aW9uIn19--536417c5b3b2844538a88b7aacad3d61ff91ccd9/animal-baby-otter.jpg",
-                        "image_filename": "animal-baby-otter.jpg",
-                        "image_on_disk": "/storage/va/ri/variants/i7toahr2unifofyosmj9vff4qga4/e1242d5284d47cbd85e182e7ca2875a74d9b2432a965fe66ac08d2f9f713110e"
-                    },
-                    {
                         "id": 3,
                         "title": "Red Panda",
                         "source": "",
@@ -117,20 +78,20 @@
         ],
         "places_with_relations": [
                {
-                        "relations": [
-                            {
-                                "id": 37,
-                                "from": {
-                                    "id": 24,
-                                    "lat": "0",
-                                    "lon": "0"
-                                },
-                                "to": {
-                                    "id": 329,
-                                    "lat": "0",
-                                    "lon": "0"
-                                }
-                     }                                
+                   "relations": [
+                      {
+                           "id": 37,
+                           "from": {
+                               "id": 24,
+                               "lat": "0",
+                               "lon": "0"
+                           },
+                           "to": {
+                               "id": 329,
+                               "lat": "0",
+                               "lon": "0"
+                           }
+                }                                
         ]
     }
 }
