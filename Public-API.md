@@ -1,7 +1,7 @@
 # Public API 
 
 The public API endpoints of ORTE-backend are built to provide data to custom applications (clients).
-Currently there are 4 endpoints available without any authentication, all of accessible them via GET requests.
+Currently there are 5 endpoints available without any authentication, all of accessible them via GET requests.
 
 ### maps#show
 **GET  /public/maps/:id**
@@ -49,3 +49,5 @@ The tags#index endpoint returns an alphabetically sorted array of tag objects fo
 If no published map exists for the required id or slug, a 403 forbidden is returned.
 
 For an example response, see [tags#index](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-tags%23index).
+
+## Filtering by tags
