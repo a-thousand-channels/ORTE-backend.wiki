@@ -11,7 +11,7 @@ The :id param can be the numeric ID or the slug of the map.
 
 If no published map with that ID or slug exists, a 403 Forbidden error with message "Map not accessible" is returned. 
 
-If the map has published layers, those are part of the response with their associated images and all the places that are marked as published with their associated objects (i.e. tags, images, audio attachments and annotations). Additionally, the relations between places are part of the response. 
+If the map has published layers, those are part of the response with their associated images and all the places that are marked as published with their associated objects (i.e. tags, images and annotations). Additionally, the relations between places are part of the response. 
 
 For an example response, see [maps#show](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-maps%23show).
 
@@ -31,7 +31,9 @@ For an example response, see [maps#allplaces](https://github.com/a-thousand-chan
 
 ### GET /public/maps/:map_id/layers/:id
 
-Similar to the previously described, the layer
+Similar to the previously described, the layer#show endpoint returns all published places with their associated objects for a published layer, specified by slug or id (or 403 if there is no match)
+
+For an example response, see [maps#allplaces](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-layers%23show).
 
 ### GET /public/maps/:map_id/layers/:layer_id/places/:id
 
