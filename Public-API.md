@@ -51,3 +51,6 @@ If no published map exists for the required id or slug, a 403 forbidden is retur
 For an example response, see [tags#index](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-tags%23index).
 
 ## Filtering by tags
+
+The above described endpoints maps#show, maps#allplaces and layers#show allow filtering of the returned places by tags.
+For each of them, an additional param `filter_by_tags=tagA,tagB` can be passed which than returns only the places that are tagged with one of the passed tags (case sensitive). By passing the param `&match_all=true`, only places are returned that mach all of the requested tags.
