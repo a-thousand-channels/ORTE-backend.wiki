@@ -39,7 +39,7 @@ For an example response, see [layers#show](https://github.com/a-thousand-channel
 The places#show endpoint returns the data for one specified place (without any associated objects). The places can be retrieved by numeric id only, and a 403 is returned if no published place exists for that ID.
 For an example response, see [places#show](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-places%23show).
 
-## tags#index
+### tags#index
 **GET /public/maps/:map_id/tags**
 
 The tags#index endpoint returns an alphabetically sorted array of tag objects for a specified map, including the count of the tagged objects (taggings). It additionally accepts an optional param for the numeric or slugged layer id: ( i.e. `?layer_id=26` or `?layer_id=parks-in-ottensen`), in case only tags for a specific layer shall be returned.
@@ -47,5 +47,3 @@ The tags#index endpoint returns an alphabetically sorted array of tag objects fo
 If no published map exists for the required id or slug, a 403 forbidden is returned.
 
 For an example response, see [tags#index](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-tags%23index).
-
-....
