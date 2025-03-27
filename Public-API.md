@@ -74,6 +74,6 @@ For an example response, see [tags#index](https://github.com/a-thousand-channels
 The above described endpoints maps#show, maps#allplaces and layers#show allow filtering of the returned places by tags.
 For each of them, an additional param `filter_by_tags=tagA,tagB` can be passed which than returns only the places that are tagged with one of the passed tags (case sensitive). 
 
-By passing the param `&match_all=true`, only places are returned that mach all of the requested tags.
+By passing the param `&match_all=true`, only places are returned that match all of the requested tags.
 
 The response structure remains the same for filtered results, for example responses see [maps#show](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-maps%23show), [layers#show](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-layers%23show) and [maps#allplaces](https://github.com/a-thousand-channels/ORTE-backend/wiki/Example-response-for-public-maps%23allplaces).
