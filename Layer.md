@@ -1,5 +1,5 @@
 Wie bereits beschrieben muß für das Erstellen einer Karte mindestens ein Layer angelegt werden.
-Layer dienen auch dazu, Inhalte und Themen für eine Karte zu strukturieren oder zu kategorisieren.
+Layer dienen auch dazu, Inhalte für eine Karte thematisch, zeitlich, räumlich zu strukturieren oder zu kategorisieren.
 
 Mögliche Anwendungsbeispiele:
 
