@@ -45,7 +45,17 @@ Have fun mapping 🙂🎊
 
 [[Wie kann ich Video hinzufügen? 🎥]]
 
-## 3. Daten Importieren + Exportieren
+## 3. Mit Daten arbeiten / Daten strukturieren
+
+[[Layer]]
+
+[[Annotation / Anmerkung]]
+
+[[Cluster]]
+
+[[Relation / Verbindung]]
+
+## 4. Daten Importieren + Exportieren
 
 [[Daten importieren]]
 
