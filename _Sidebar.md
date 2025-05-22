@@ -3,8 +3,8 @@
 ### [[Wie erstelle ich eine Karte? 🌎]]
 ### [[Wie erstelle ich einen Layer? 🗂]]
 ### [[Wie kann ich einen Ort kartieren?📍]]
-## 2. Bilder, Audio, Video
-## 3. Daten strukturieren 💾
+## 2. Bilder, Audio, Video 💿
+## 3. Daten strukturieren 🗃️
 ### [[Layer]]
 ### [[Annotation / Anmerkung]]
 ### [[Cluster]]
