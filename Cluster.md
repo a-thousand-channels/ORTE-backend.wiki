@@ -16,7 +16,7 @@ Die folgende Grafik zeigt exemplarisch 3 Darstellungen von Clustern.
 
 ![A 1000 Channnels_Grafik_Cluster](https://github.com/user-attachments/assets/fa8c5974-12d7-4360-b560-c452bdc58d5d)
 
-Zigzag cluster:
+**Zigzag cluster:**
 
 Aus einem einfachen Marker für einen Ort wird ein Punkt mit mehreren Zacken, wenn mehr Einträge mit gleichen Geodaten oder Adressen auf der Karte angelegt werden, vergleichbar mit  einer Sonne mit mehreren Sonnenstrahlen. Die Zacken oder Strahlen zeigen bereits visuell an, dass es für den Ort mehrere Einträge gibt.
 
@@ -29,7 +29,7 @@ Dort werden nur die Einträge zu einem Cluster gruppiert,  die einem Layer (und 
 
 Es folgt ein Screenshot aus der Lacune Map…
 
-Zigzag cluster w/gradient
+**Zigzag cluster w/gradient**
 
 Für Zigzag cluster with gradient experimentieren wir aktuell  mit Farbverläufen , um Cluster zu einem Ort /Place zu visualisieren, dessen Einträge verschiedenen Layern zugeordnet sind. Und damit auch verschiedenen, farblich gekennzeichneten Layern (Themen / Bereichen / Kategorien) im Frontend, also der Ansicht für Besucher*innen der Karte.
 
