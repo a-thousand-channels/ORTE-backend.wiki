@@ -11,7 +11,6 @@ Wenn  in die Karte gezoomt wird, lösen sich diese Cluster (oder auch Gruppierun
 Unter den Funktionen / Einstellungen beim Erstellen oder Hinzufügen einer Karte gibt es den Bereich „Marker display mode“. In einem Dropdown-Menü können aktuell 4 Optionen für die Darstellung von Clustern ausgewählt werden:  Cluster, Zigzag cluster, Zigzag cluster w/gradient, Single.
 
 ![Marker_display.png](https://github.com/a-thousand-channels/a1000c-assets/blob/45600323619d9eb438a1ebefdbb9300acdecbe12/wiki/clusters/Marker_display.png)
-Tbc: Screenshot aus dem ORTE Backend
 
 Die folgende Grafik zeigt exemplarisch 3 Darstellungen von Clustern.
 
