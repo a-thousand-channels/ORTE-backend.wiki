@@ -49,7 +49,7 @@ Have fun mapping 🙂🎊
 
 [[Layer 📑]]
 
-[[Annotation / Anmerkung]]
+[[Annotation / Anmerkung 💬]]
 
 [[Cluster 🌼]]
 
