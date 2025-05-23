@@ -20,6 +20,8 @@ Die folgende Grafik zeigt exemplarisch 3 Darstellungen von Clustern.
 
 ![A 1000 Channnels_Grafik_Cluster](https://github.com/user-attachments/assets/fa8c5974-12d7-4360-b560-c452bdc58d5d)
 
+<img src="https://github.com/user-attachments/assets/fa8c5974-12d7-4360-b560-c452bdc58d5d" alt="A 1000 Channnels_Grafik_Cluster" width="300" height="200">
+
 **Zigzag cluster:**
 
 Aus einem einfachen Marker für einen Ort wird ein Punkt mit mehreren Zacken, wenn mehr Einträge mit gleichen Geodaten oder Adressen auf der Karte angelegt werden, vergleichbar mit  einer Sonne mit mehreren Sonnenstrahlen. Die Zacken oder Strahlen zeigen bereits visuell an, dass es für den Ort mehrere Einträge gibt.
