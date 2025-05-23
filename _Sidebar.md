@@ -5,7 +5,7 @@
 ### [[Wie kann ich einen Ort kartieren? 📍]]
 ## 2. Bilder, Audio, Video 💿
 ## 3. Daten strukturieren 🗃️
-### [[Layer]]
+### [[Layer 📑]]
 ### [[Annotation / Anmerkung]]
 ### [[Cluster 🌼]]
 ### [[Relation / Verbindung]]
