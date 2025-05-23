@@ -18,9 +18,10 @@ Unter den Funktionen / Einstellungen beim Erstellen oder Hinzufügen einer Karte
 
 ![Marker_display.png](https://github.com/a-thousand-channels/a1000c-assets/blob/45600323619d9eb438a1ebefdbb9300acdecbe12/wiki/clusters/Marker_display.png)
 
->Die folgende Grafik zeigt exemplarisch 3 Darstellungen von Clustern.
 
 <img src="https://github.com/user-attachments/assets/fa8c5974-12d7-4360-b560-c452bdc58d5d" alt="A 1000 Channnels_Grafik_Cluster" width="50%" height="auto">
+>Die Grafik zeigt exemplarisch 3 Darstellungen von Clustern.
+
 
 **Zigzag cluster:**
 
