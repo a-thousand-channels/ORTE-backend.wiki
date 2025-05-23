@@ -51,7 +51,7 @@ Have fun mapping 🙂🎊
 
 [[Annotation / Anmerkung]]
 
-[[Cluster 🌼]]
+[[Cluster🌼]]
 
 [[Relation / Verbindung]]
 
