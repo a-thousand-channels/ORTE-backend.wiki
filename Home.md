@@ -53,7 +53,7 @@ Have fun mapping 🙂🎊
 
 [[Cluster 🌼]]
 
-[[Relation / Verbindung]]
+[[Relation / Verbindung ➰]]
 
 ## 4. Daten Importieren + Exportieren
 
