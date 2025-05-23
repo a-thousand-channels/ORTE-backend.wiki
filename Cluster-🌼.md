@@ -18,8 +18,6 @@ Unter den Funktionen / Einstellungen beim Erstellen oder Hinzufügen einer Karte
 
 Die folgende Grafik zeigt exemplarisch 3 Darstellungen von Clustern.
 
-![A 1000 Channnels_Grafik_Cluster](https://github.com/user-attachments/assets/fa8c5974-12d7-4360-b560-c452bdc58d5d)
-
 <img src="https://github.com/user-attachments/assets/fa8c5974-12d7-4360-b560-c452bdc58d5d" alt="A 1000 Channnels_Grafik_Cluster" width="50%" height="auto">
 
 **Zigzag cluster:**
