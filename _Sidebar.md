@@ -6,7 +6,7 @@
 ## 2. Bilder, Audio, Video 💿
 ## 3. Daten strukturieren 🗃️
 ### [[Layer 📑]]
-### [[Annotation / Anmerkung]]
+### [[Annotation / Anmerkung 💬]]
 ### [[Cluster 🌼]]
 ### [[Relation / Verbindung]]
 ## 4. Daten Importieren ⬇️
