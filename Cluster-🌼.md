@@ -8,7 +8,7 @@ Cluster bilden sich auch, wenn aus der Karte gezoomt wird. Mehrere Orte gruppier
 
 Wenn  in die Karte gezoomt wird, lösen sich diese Cluster (oder auch Gruppierungen) wieder auf. Je näher ich an einen Ort zoome – hier gemeint ist eine Region, eine Stadt, eine Straße oder eben auch ein bestimmter Ort bzw. Raum – werden wieder einfache Marker angezeigt. Oder auch Cluster, wenn es für einen Ort – definiert über seine Adresse oder Geo-Daten – mehrere Einträge gibt.
 
-![Record_Clusters.gif](https://github.com/a-thousand-channels/a1000cassets/blob/45600323619d9eb438a1ebefdbb9300acdecbe12/wiki/clusters/Record_Clusters.gif=100x200)
+![Record_Clusters.gif](https://github.com/a-thousand-channels/a1000cassets/blob/45600323619d9eb438a1ebefdbb9300acdecbe12/wiki/clusters/Record_Clusters.gif)
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/45600323619d9eb438a1ebefdbb9300acdecbe12/wiki/clusters/Record_Clusters.gif" alt="Record_Clusters.gif" style="width:150%; height:auto;">
 
