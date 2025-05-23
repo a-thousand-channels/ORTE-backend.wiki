@@ -7,7 +7,7 @@
 ## 3. Daten strukturieren 🗃️
 ### [[Layer]]
 ### [[Annotation / Anmerkung]]
-### [[Cluster]]
+### [[Cluster 🌼]]
 ### [[Relation / Verbindung]]
 ## 4. Daten Importieren ⬇️
 
