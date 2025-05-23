@@ -5,6 +5,7 @@ Dies ist der Fall, wenn es zu einem Ort / Place mehrere Einträge gibt, also meh
 Cluster bilden sich auch, wenn aus der Karte gezoomt wird. Mehrere Orte gruppieren sich dann zu einem Cluster. Das betrifft in diesem Fall dann nicht nur die Einträge zu einem Ort, sondern gruppiert erst die Orte aus der Umgebung (Straßen, Quartiere, Stadtviertel…) und wenn weiter gezoomt wird auch Städte, Regionen, Länder.
 
 --
+
 ❗In der Kartenansicht werden Grenzen – national oder anderer Art – in der Bildung von Clustern nicht berücksichtigt.
 --
 
