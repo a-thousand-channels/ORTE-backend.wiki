@@ -12,6 +12,8 @@ Wenn  in die Karte gezoomt wird, lösen sich diese Cluster (oder auch Gruppierun
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/45600323619d9eb438a1ebefdbb9300acdecbe12/wiki/clusters/Record_Clusters.gif" alt="Record_Clusters.gif" width="50%" height="auto">
 
+![Record_Clusters_M.gif](https://github.com/a-thousand-channels/a1000c-assets/tree/d93c2b57d1484c787d3ecd8e7d84e86e19825456/wiki/clusters)
+
 Unter den Funktionen / Einstellungen beim Erstellen oder Hinzufügen einer Karte gibt es den Bereich „Marker display mode“. In einem Dropdown-Menü können aktuell 4 Optionen für die Darstellung von Clustern ausgewählt werden:  Cluster, Zigzag cluster, Zigzag cluster w/gradient, Single.
 
 ![Marker_display.png](https://github.com/a-thousand-channels/a1000c-assets/blob/45600323619d9eb438a1ebefdbb9300acdecbe12/wiki/clusters/Marker_display.png)
