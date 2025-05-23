@@ -8,7 +8,7 @@
 ### [[Layer 📑]]
 ### [[Annotation / Anmerkung 💬]]
 ### [[Cluster 🌼]]
-### [[Relation / Verbindung]]
+### [[Relation / Verbindung ➰]]
 ## 4. Daten Importieren ⬇️
 
 ## 5. Exportieren ⬆️
