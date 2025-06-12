@@ -9,4 +9,8 @@ Mögliche Anwendungsbeispiele können sein:
 
 Natürlich können im 2. Beispiel auch mehrere Anmerkungen für die erzählenden Personen angelegt werden. Am Ende ist es immer eine Entscheidung, wieviel Ihr zu einem Ort / Eintrag auf der Karte erzählen möchtet.
 
+<img src="https://github.com/user-attachments/assets/fa8c5974-12d7-4360-b560-c452bdc58d5d" alt="Screenshot Annotations.png" width="50%" height="auto">
+
+
+
 Anmerkungen können eine gute Funktion sein, um verschiedene Perspektiven auf und Erzählungen von einem Ort oderEreignis darzustellen.
