@@ -1,4 +1,4 @@
-# **Menu**
+# **[[Home]]**
 ## 1. Erste Schritte 🗺️
 ### [[Wie erstelle ich eine Karte? 🌎]]
 ### [[Wie erstelle ich einen Layer? 🗂]]
