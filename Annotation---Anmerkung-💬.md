@@ -10,4 +10,13 @@ Mögliche Anwendungsbeispiele können sein:
 Natürlich können im 2. Beispiel auch mehrere Anmerkungen für die erzählenden Personen angelegt werden. Am Ende ist es immer eine Entscheidung, wieviel Ihr zu einem Ort / Eintrag auf der Karte erzählen möchtet.
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/46f4371ed4aea1fed7596b1388422546c59ef2a8/wiki/annotation/Screenshot%20Annotations.png)
->Anmerkungen können eine gute Funktion sein, um verschiedene Perspektiven auf und Erzählungen von einem Ort oderEreignis darzustellen.
+>Anmerkungen können eine gute Funktion sein, um verschiedene Perspektiven auf und Erzählungen von einem Ort oder Ereignis darzustellen.
+
+---
+**Wie kann ich Annotations zu einem Ort einfügen?**
+
+
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/417e6981e7a6ebe5934ed6b685077f5a9f5aa25c/wiki/annotation/Add%20annotation_Ort.gif)
+
+
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/417e6981e7a6ebe5934ed6b685077f5a9f5aa25c/wiki/annotation/Annotations%20Places_Menu.gif)
