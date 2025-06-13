@@ -34,10 +34,12 @@ Below the text fields on the right side there are options to insert images:
 
 How to insert images is explained under 2. images, audio, video.
 
-_❗️For the functions on the left "Remove Exif Data" and "Rasterize Images" see Privacy Features._
+```
+❗️For the functions on the left "Remove Exif Data" and "Rasterize Images" see Privacy Features._
 
 You are automatically assigned a colour - 'Marker Color'. The places you create are displayed with this colour. <br>
 On the right-hand side, other colours are suggested as alternatives from which you can choose. 
+```
 
 _❗️You can also determine the colour yourself by entering a colour code._
 
