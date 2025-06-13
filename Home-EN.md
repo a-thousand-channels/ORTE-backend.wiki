@@ -1,5 +1,4 @@
 # Welcome to the ORTE backend Wiki!
---
 
 Before you can create your own map, you need a log in for ORTE backend.
 You can reach us via [email](mailto:hello@a-thousand-channels.xyz), [Github](https://github.com/a-thousand-channels/) and [Element](https://matrix.to/#/#a-thousand-channels:matrix.org).
