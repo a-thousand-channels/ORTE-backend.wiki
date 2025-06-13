@@ -7,6 +7,8 @@ _❗️If you do not want to work with several layers for your map, the layer ca
 To create a first layer, click on the bar '+ Create a layer for this map'.
 To add more layers, just click on the '+' sign on the right.
 
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/90d59a97bd22615654721352653586b5a7b823b9/wiki/layer/Create%20a%20new%20layer.png)
+
 ---
 
 ![](https://github.com/a-thousand-channels/a-thousand-channels/blob/main/static/wiki/Screenshot%202022-02-12%20at%2015.44.08.jpg?raw=true)
