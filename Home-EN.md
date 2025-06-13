@@ -1,5 +1,4 @@
---
-Welcome to the ORTE backend Wiki!
+# Welcome to the ORTE backend Wiki!
 --
 
 Before you can create your own map, you need a log in for ORTE backend.
