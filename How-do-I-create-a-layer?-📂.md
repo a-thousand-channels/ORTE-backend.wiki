@@ -2,7 +2,7 @@ Layers can structure your map thematically, temporally, spatially, e.g. if you t
 
 >_❗️It is necessary to create at least one layer for your map. Only then can you create places / points of interest and add further material - pictures, audio, video._
 
-_❗️If you do not want to work with several layers for your map, the layer can also have the same name as the map._
+>_❗️If you do not want to work with several layers for your map, the layer can also have the same name as the map._
 
 
 To create a first layer, click on the bar '+ Create a layer for this map'.
