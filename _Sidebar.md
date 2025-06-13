@@ -1,6 +1,8 @@
+English -> 🇬🇧 [[Home EN]]
+--
 # **[[Home]]**
 ## 1. Erste Schritte 🗺️
-### [[Wie erstelle ich eine Karte? 🌎]]
+### [[Wie erstelle ich eine Karte? 🌎
 ### [[Wie erstelle ich einen Layer? 🗂]]
 ### [[Wie kann ich einen Ort kartieren? 📍]]
 ## 2. Bilder, Audio, Video 💿
