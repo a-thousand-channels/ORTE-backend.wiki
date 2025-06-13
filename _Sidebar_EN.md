@@ -1,6 +1,6 @@
 English -> 🇬🇧 [[Home EN]]
 --
-# **[[Home]]**
+# **[[Home DE]]**
 ## 1. Erste Schritte 🗺️
 ### [[Wie erstelle ich eine Karte? 🌎
 ### [[Wie erstelle ich einen Layer? 🗂]]
