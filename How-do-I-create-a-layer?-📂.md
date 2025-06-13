@@ -19,6 +19,10 @@ In the window that pops up now you have different options for information about 
 
 In addition, you can enter text for a teaser if the text in the description is longer. You can also insert credits, e.g. for people who have supported you, information about copyright or funding.
 
+
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/90d59a97bd22615654721352653586b5a7b823b9/wiki/layer/New%20layer%201.png" alt="New layer 1.png" width="70%" height="auto">
+
+
 _❗️As when creating the map, it is also necessary to enter a title when creating a layer, otherwise you will get an error message._
 
 _❗️Again, you have the option of using the Publish button to keep the layer on the map invisible or to publish it._
