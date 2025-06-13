@@ -7,5 +7,5 @@
 
 **Wie kann ich Relations zwischen zwei Orte angeben?**
 
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/cef136217f439ed88032ee4be3b13211a2a12a25/wiki/relation/relations_display_menu.gif)
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/cef136217f439ed88032ee4be3b13211a2a12a25/wiki/relation/Create%20relation_places%20menu.gif)
 
