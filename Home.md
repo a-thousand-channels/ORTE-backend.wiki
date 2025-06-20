@@ -1,7 +1,6 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/74b69cfacfc96a3468a582368061edc2d827b50e/wiki/banner%20A%20handbook.png)
+
 # 🎨 Willkommen im ORTE backend Wiki!
-
-# 🔧 Welcome to the ORTE backend Wiki! 
-
 ### // Deutsch
 
 Bevor Du eine eigene Karte erstellen kannst, brauchst Du einen Log-In für Orte backend.<br>
@@ -16,6 +15,10 @@ Wenn Du auf das 'i' gehst oder mit der Mouse darüber fährst, springt ein Komme
 
 Viel Spaß beim Mappen 🙂🎊
 
+
+
+
+# 🔧 Welcome to the ORTE backend Wiki! 
 ### // English
 
 Before you can create your own map, you need a log in for ORTE backend.<br>
