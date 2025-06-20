@@ -3,7 +3,6 @@
 # 🔧 Welcome to the ORTE backend Wiki! 
 
 ### // Deutsch
---
 
 Bevor Du eine eigene Karte erstellen kannst, brauchst Du einen Log-In für Orte backend.<br>
 Du kannst uns über [E-Mail](mailto:hello@a-thousand-channels.xyz), [Github](https://github.com/a-thousand-channels/) und [Element](https://matrix.to/#/#a-thousand-channels:matrix.org) erreichen.<br>
@@ -18,7 +17,6 @@ Wenn Du auf das 'i' gehst oder mit der Mouse darüber fährst, springt ein Komme
 Viel Spaß beim Mappen 🙂🎊
 
 ### // English
---
 
 Before you can create your own map, you need a log in for ORTE backend.<br>
 You can reach us via [email](mailto:hello@a-thousand-channels.xyz), [Github](https://github.com/a-thousand-channels/) and [Element](https://matrix.to/#/#a-thousand-channels:matrix.org).<br>
