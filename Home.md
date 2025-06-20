@@ -57,9 +57,21 @@ Have fun mapping 🙂🎊
 
 ## 4. Daten Importieren + Exportieren
 
-[[Daten importieren]]
+[[Manueller import]]
+
+[[Import CSV Dateien]]
+
+[[Bilder importieren]]
+
+
+## 5. Daten Exportieren
 
 [[Daten exportieren]]
+
+
+---
+
+### // English
 
 ## 1. First steps to create a map
 
