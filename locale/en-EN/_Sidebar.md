@@ -1,0 +1,17 @@
+
+--
+# **[[Home]]**
+## 1. First Steps 🗺️
+### [[Wie erstelle ich eine Karte? 🌎]]
+### [[Wie erstelle ich einen Layer? 🗂]]
+### [[Wie kann ich einen Ort kartieren? 📍]]
+## 2. Bilder, Audio, Video 💿
+## 3. Daten strukturieren 🗃️
+### [[Layer 📑]]
+### [[Annotation / Anmerkung 💬]]
+### [[Cluster 🌼]]
+### [[Relation / Verbindung ➰]]
+## 4. Daten Importieren ⬇️
+
+## 5. Exportieren ⬆️
+### [[Daten exportieren]]
