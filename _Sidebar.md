@@ -16,4 +16,4 @@ English -> 🇬🇧 [[Home EN]]
 ## 5. Exportieren ⬆️
 ### [[Daten exportieren]]
 
-## 6. Handbook (PDF) 
+## --> Handbook (PDF) 
