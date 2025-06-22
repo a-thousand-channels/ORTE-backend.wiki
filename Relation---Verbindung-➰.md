@@ -7,7 +7,28 @@ Oder auch: „Danach sind wir immer weiter gezogen in die Kneipe …und manchmal
 In diesem Beispiel können Verbindungen zwischen Orten hergestellt werden als lineare Erzählung, Erinnerung an eine Nacht.
 Wenn andere Personen von diesen Orten erzählen: „… und nachmittags haben wir uns im Sommer im Freibad … verabredet. Da gab es diese Ecke, wo sich die Lesben getroffen haben …“ können in diesem Fall die Einträge (Erzählungen, Erinnerungen…) verschiedener Personen zu einem Ort miteinander verbunden werden.
 
-Das sind Beispiele, die wir zur Veranschaulichung erfunden haben, auch wenn sie inspiriert sind aus Einträgen der Karten, die bisher mit A Thousand Channels erstellt wurden.
+Das sind Beispiele, die wir zur Veranschaulichung erfunden haben. Sie sind inspiriert aus Einträgen der Karten, die bisher mit A Thousand Channels erstellt wurden.
+
+Für die Darstellung und Visualisierung im Frontend haben wir bisher mit zwei verschiedenen Umsetzungen gearbeitet.
+
+Auf der Karte „“ werden die Relations / Verbindungen als farbige, gebogene Linien angezeigt, die Einträge miteinander verbinden. 
+Für die Karte wurden 2021 in dem Projekt „Intersections und Constellations“ 7 qualitative Interviews geführt mit Protagonist*innen, die in den 1990er Jahren in Bremen in schwulen, lesbischen und queeren Kontexten aktiv waren. Die Idee war, die unterschiedlichen Zugänge, Verortungen und Perspektiven miteinander in Bezug zu setzen und so eine Erzählung über Verbindungen, Konstellationen und Netzwerke zu schaffen.
+
+Screenshot FGTQ mit Verbindungslinien?
+
+Zusätzlich zu den farbigen Verbindungslinien bieten die Einträge Verweise auf weitere Orte und Ereignissen (See also…, Jump to …),, die in dem Eintrag erwähnt werden. Dies können Einträge zu derselben Person sein, aber auch Einträge zu anderen Personen, die von denselben Orten und Ereignissen erzählen.
+
+Screenshot FGTQ Eintrag mit Verweisen?
+
+Auch für die Lacune Map zu lesbischem* Leben in Hamburg wurden Relations gesetzt. Am Ende eines Beitrages gibt es dann als Button einen Verweis auf einen weiteren Eintrag.
+
+Die Lacune Map wir durch Layer gegliedert: 
+* in thematische , farbig unterschiedene Bereiche (Biografisches, Kunst und Kultur, Medien etc.) und 
+* formelle Unterscheidungen der Erzählung (autobiografisch, recherchiert, selbstaussage), angezeigt durch verschiedene Formen der Marker (Kreis, Raute, Parallelogramm).
+
+Auch auf Grund dieser bereits unterschiedlichen visuellen Übersetzungen von Inhalt und Form haben wir uns gegen eine weitere visuelle Komponente in der Kartenansicht entschieden, wie die der farbigen Verbindungslinien / Relations wie sie auf der Karte From Gay To Queer zum Einsatz kommt.
+
+Screenshot Lacune Eintrag mit Verweis? Hier oder nach dem 1. Absatz?
 
 **Relations anzeigen im Orte-Backend**
 
