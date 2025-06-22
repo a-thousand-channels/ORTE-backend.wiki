@@ -18,6 +18,8 @@ Screenshot FGTQ mit Verbindungslinien?
 
 Zusätzlich zu den farbigen Verbindungslinien bieten die Einträge Verweise auf weitere Orte und Ereignissen (See also…, Jump to …),, die in dem Eintrag erwähnt werden. Dies können Einträge zu derselben Person sein, aber auch Einträge zu anderen Personen, die von denselben Orten und Ereignissen erzählen.
 
+
+
 Screenshot FGTQ Eintrag mit Verweisen?
 
 Auch für die Lacune Map zu lesbischem* Leben in Hamburg wurden Relations gesetzt. Am Ende eines Beitrages gibt es dann als Button einen Verweis auf einen weiteren Eintrag.
