@@ -18,7 +18,7 @@ Screenshot FGTQ mit Verbindungslinien?
 
 Zusätzlich zu den farbigen Verbindungslinien bieten die Einträge Verweise auf weitere Orte und Ereignissen (See also…, Jump to …),, die in dem Eintrag erwähnt werden. Dies können Einträge zu derselben Person sein, aber auch Einträge zu anderen Personen, die von denselben Orten und Ereignissen erzählen.
 
-<img width="305" alt="FGTQ_Screenshot_fuer Wiki_Relations_01" src="https://github.com/user-attachments/assets/179e2566-404f-4af0-b34b-4e42cab113d1" />
+<img width="405" alt="FGTQ_Screenshot_fuer Wiki_Relations_01" src="https://github.com/user-attachments/assets/179e2566-404f-4af0-b34b-4e42cab113d1" />
 
 Screenshot FGTQ Eintrag mit Verweisen?
 
