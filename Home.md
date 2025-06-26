@@ -1,25 +1,6 @@
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/74b69cfacfc96a3468a582368061edc2d827b50e/wiki/banner%20A%20handbook.png)
 
-# 🎨 Willkommen im ORTE backend Wiki!
-### // Deutsch
-
-Bevor Du eine eigene Karte erstellen kannst, brauchst Du einen Log-In für Orte backend.<br>
-Du kannst uns über [E-Mail](mailto:hello@a-thousand-channels.xyz), [Github](https://github.com/a-thousand-channels/) und [Element](https://matrix.to/#/#a-thousand-channels:matrix.org) erreichen.<br>
-Melde Dich bei uns mit Deiner Idee. Gemeinsam klären wir, was Du für Deine Karte brauchst.
-
-Hier stellen wir Informationen zusammen, die die Features im Backend vorstellen und erklären, wie Du sie nutzen kannst. 
-Du kannst nachschauen wie du Karten anlegst, Einträge machst oder das Design Deiner Karte bestimmst.
-
-Im Orte backend findest Du unter mehreren Features ein kleines Info-Symbol. 
-Wenn Du auf das 'i' gehst oder mit der Mouse darüber fährst, springt ein Kommentar-Fenster auf, in dem wir die Funktion direkt erklären und wie Du sie nutzen kannst.
-
-Viel Spaß beim Mappen 🙂🎊
-
-
-
-
 # 🔧 Welcome to the ORTE backend Wiki! 
-### // English
 
 Before you can create your own map, you need a log in for ORTE backend.<br>
 You can reach us via [email](mailto:hello@a-thousand-channels.xyz), [Github](https://github.com/a-thousand-channels/) and [Element](https://matrix.to/#/#a-thousand-channels:matrix.org).<br>
@@ -32,7 +13,6 @@ In the Orte backend you will find a small info symbol under several features. If
 
 Have fun mapping 🙂🎊
 
----
 
 ## 1. Erste Schritte, eine Karte zu erstellen
 
