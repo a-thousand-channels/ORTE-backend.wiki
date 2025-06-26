@@ -1,5 +1,3 @@
-
---
 # [[-->Deutsch|Home-de-DE]]
 
 # [[Home]]
