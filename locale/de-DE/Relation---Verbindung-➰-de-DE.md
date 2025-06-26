@@ -46,7 +46,7 @@ Die Lacune Map wird durch Layer gegliedert:
 
 Auch auf Grund dieser bereits unterschiedlichen visuellen Übersetzungen von Inhalt und Form haben wir uns gegen eine weitere visuelle Komponente in der Kartenansicht entschieden, wie die der farbigen Verbindungslinien / Relations.
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/9c53cc44bf2d36bb9e57942445caf57e9a0ed8ee/wiki/relation/Lacune_Screenshot_Relations_Siehe%20auch_03.png" alt="Ausschnitt: Eintrag zu Claire Waldoff mit Button zu einem weiteren Eintrag zu Claire Waldoff" width="50%" height="auto">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/9c53cc44bf2d36bb9e57942445caf57e9a0ed8ee/wiki/relation/Lacune_Screenshot_Relations_Siehe%20auch_03.png" alt="Ausschnitt: Eintrag zu Claire Waldoff mit Button zu einem weiteren Eintrag zu Claire Waldoff" width="60%" height="auto">
 
 _Screenshot: Eintrag auf Lacune mit Button "Siehe auch"_
 
