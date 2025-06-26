@@ -1,7 +1,6 @@
 
 --
 # [[-->Deutsch|Home-de-DE]]
-# **[[English|Home]]**
 
 # [[Home]]
 ## 1. Erste Schritte 🗺️
