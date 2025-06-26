@@ -14,6 +14,6 @@ Du kannst sie aber auch erstmal ignorieren und später eingeben.
 
 
 
-_❗️ Der Titel muß ausgefüllt sein, sonst bekommst Du die Fehlermeldung: can't be blank._
+❗️ Der Titel muß ausgefüllt sein, sonst bekommst Du die Fehlermeldung: can't be blank.
 
 Am Ende klickst Du auf 'Create Map' – und die Karte ist erstellt. 🙂
