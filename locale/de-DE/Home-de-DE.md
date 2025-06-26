@@ -1,4 +1,4 @@
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/74b69cfacfc96a3468a582368061edc2d827b50e/wiki/banner%20A%20handbook.png)
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/29ebad7209ae042d62cfef6e0de917136a924aeb/wiki/Titelbilder/Cover%20ATC%20Handbook_Horizontal.jpg)
 
 # 🎨 Willkommen im ORTE backend Wiki!
 
