@@ -14,50 +14,6 @@ In the Orte backend you will find a small info symbol under several features. If
 Have fun mapping 🙂🎊
 
 
-## 1. Erste Schritte, eine Karte zu erstellen
-
-[[Wie erstelle ich eine Karte? 🌎]]
-
-[[Wie erstelle ich einen Layer? 🗂]]
-
-[[Wie kann ich einen Ort kartieren? 📍]]
-
-## 2. Bilder, Audio, Video
-
-[[Wie kann ich Bilder hinzufügen? 📷]]
-
-[[Wie kann ich Audio hinzufügen? 🎙]]
-
-[[Wie kann ich Video hinzufügen? 🎥]]
-
-## 3. How to structure your database
-
-[[Layer 📑]]
-
-[[Annotations 💬]]
-
-[[Clusters 🌼]]
-
-[[Relations ➰]]
-
-## 4. Daten Importieren + Exportieren
-
-[[Manueller import]]
-
-[[Import CSV Dateien]]
-
-[[Bilder importieren]]
-
-
-## 5. Daten Exportieren
-
-[[Daten exportieren]]
-
-
----
-
-### // English
-
 ## 1. First steps to create a map
 
 [[How do I create a map? 🌎]]
