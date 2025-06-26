@@ -18,7 +18,7 @@ Für die Darstellung und Visualisierung im Frontend haben wir bisher mit zwei ve
 Auf der Karte [From Gay To Queer](https://from-gay-to-queer.net/) werden die Relations / Verbindungen als farbige, gebogene Linien angezeigt, die Einträge miteinander verbinden. 
 Für die Karte wurden 2021 in dem Projekt „Intersections und Constellations“ 7 qualitative Interviews geführt mit Protagonist*innen, die in den 1990er Jahren in Bremen in schwulen, lesbischen und queeren Kontexten aktiv waren. Die Idee war, die unterschiedlichen Zugänge, Verortungen und Perspektiven miteinander in Bezug zu setzen und so eine Erzählung über Verbindungen, Konstellationen und Netzwerke zu schaffen.
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/0ce642dd6082addd0b74e762649131a9bf92f378/wiki/relation/FGTQ_Screenshot_Relations_01.png" alt="Kartenausschnitt mit farbigen Punkten und Verbindungslinien" width="50%" height="auto">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/0ce642dd6082addd0b74e762649131a9bf92f378/wiki/relation/FGTQ_Screenshot_Relations_01.png" alt="Kartenausschnitt mit farbigen Punkten und Verbindungslinien" width="55%" height="auto">
 
 _Screenshot: Kartenausschnitt aus „From Gay To Queer“ mit Relations_
 
@@ -46,7 +46,7 @@ Die Lacune Map wird durch Layer gegliedert:
 
 Auch auf Grund dieser bereits unterschiedlichen visuellen Übersetzungen von Inhalt und Form haben wir uns gegen eine weitere visuelle Komponente in der Kartenansicht entschieden, wie die der farbigen Verbindungslinien / Relations.
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/9c53cc44bf2d36bb9e57942445caf57e9a0ed8ee/wiki/relation/Lacune_Screenshot_Relations_Siehe%20auch_03.png" alt="Ausschnitt: Eintrag zu Claire Waldoff mit Button zu einem weiteren Eintrag zu Claire Waldoff" width="60%" height="auto">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/9c53cc44bf2d36bb9e57942445caf57e9a0ed8ee/wiki/relation/Lacune_Screenshot_Relations_Siehe%20auch_03.png" alt="Ausschnitt: Eintrag zu Claire Waldoff mit Button zu einem weiteren Eintrag zu Claire Waldoff" width="55%" height="auto">
 
 _Screenshot: Eintrag auf Lacune mit Button "Siehe auch"_
 
