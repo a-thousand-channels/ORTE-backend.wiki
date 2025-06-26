@@ -12,3 +12,5 @@ Eine einfache Form für eine Struktur kann sein, Orte bzw. Einträge zu kategori
 
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/07203b2a8873a3ac4dff717027d940053186b6b7/wiki/layer/Layers.png" alt="Layers.png" width="100%" height="auto">
+
+Ansicht alle Layer auf einer Karte.
