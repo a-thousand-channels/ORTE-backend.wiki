@@ -9,6 +9,8 @@ Wenn andere Personen von diesen Orten erzählen: „… und nachmittags haben wi
 
 Das sind Beispiele, die wir zur Veranschaulichung erfunden haben. Sie sind inspiriert aus Einträgen der Karten, die bisher mit A Thousand Channels erstellt wurden.
 
+---
+
 Für die Darstellung und Visualisierung im Frontend haben wir bisher mit zwei verschiedenen Umsetzungen gearbeitet.
 
 Auf der Karte [From Gay To Queer](https://from-gay-to-queer.net/) werden die Relations / Verbindungen als farbige, gebogene Linien angezeigt, die Einträge miteinander verbinden. 
@@ -23,6 +25,8 @@ Angezeigt werden die Verbindungslinien zwischen Einträgen / Orten aus allen Lay
 Im Layer wurden unter den Einstellungen für Relations folgende Optionen ausgewählt, siehe auch den folgenden Screenshot.
 Die Relations / Verbindungslinien werden gebogen dargestellt.
 Für die Farbgebung wurde als Default-Wert random colored ausgewählt.
+
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/4b9e171f04dee0aba369925f717b69abfa067d01/wiki/relation/FGTQ_Screenshot_Orte_backend_Layer_relations_01.png" alt="Ansicht im Orte Backend mit Einstellungen für die Darstellung und Farben der Linien" width="50%" height="auto">
 
 _Screenshot: Einstellungen für Relations unter Layer im Orte backend von A Thousand Channels_
 
