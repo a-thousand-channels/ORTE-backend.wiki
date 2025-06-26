@@ -11,6 +11,8 @@ Das sind Beispiele, die wir zur Veranschaulichung erfunden haben. Sie sind inspi
 
 ---
 
+**Darstellung von Relations**
+
 Für die Darstellung und Visualisierung im Frontend haben wir bisher mit zwei verschiedenen Umsetzungen gearbeitet.
 
 Auf der Karte [From Gay To Queer](https://from-gay-to-queer.net/) werden die Relations / Verbindungen als farbige, gebogene Linien angezeigt, die Einträge miteinander verbinden. 
@@ -23,8 +25,8 @@ _Screenshot: Kartenausschnitt aus „From Gay To Queer“ mit Relations_
 Angezeigt werden die Verbindungslinien zwischen Einträgen / Orten aus allen Layern.
 
 Im Layer wurden unter den Einstellungen für Relations folgende Optionen ausgewählt, siehe auch den folgenden Screenshot.
-Die Relations / Verbindungslinien werden gebogen dargestellt.
-Für die Farbgebung wurde als Default-Wert random colored ausgewählt.
+* Die Relations / Verbindungslinien werden gebogen dargestellt (Ausgewählt ist der Wert 1).
+* Für die Farbgebung wurde als Default-Wert random colored ausgewählt.
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/4b9e171f04dee0aba369925f717b69abfa067d01/wiki/relation/FGTQ_Screenshot_Orte_backend_Layer_relations_01.png" alt="Ansicht im Orte Backend mit Einstellungen für die Darstellung und Farben der Linien" width="80%" height="auto">
 
@@ -38,14 +40,15 @@ _Screenshot: Eintrag auf "From Gay To Queer" mit Verweisen_
 
 Auch für die [Lacune Map](https://lacune-map.de/) zu lesbischem* Leben in Hamburg wurden Relations gesetzt. Am Ende eines Beitrages gibt es dann als Button einen Verweis auf einen weiteren Eintrag.
 
-Die Lacune Map wir durch Layer gegliedert: 
+Die Lacune Map wird durch Layer gegliedert: 
 * in thematische , farbig unterschiedene Bereiche (Biografisches, Kunst und Kultur, Medien etc.) und 
 * formelle Unterscheidungen der Erzählung (autobiografisch, recherchiert, selbstaussage), angezeigt durch verschiedene Formen der Marker (Kreis, Raute, Parallelogramm).
 
-Auch auf Grund dieser bereits unterschiedlichen visuellen Übersetzungen von Inhalt und Form haben wir uns gegen eine weitere visuelle Komponente in der Kartenansicht entschieden, wie die der farbigen Verbindungslinien / Relations wie sie auf der Karte From Gay To Queer zum Einsatz kommt.
+Auch auf Grund dieser bereits unterschiedlichen visuellen Übersetzungen von Inhalt und Form haben wir uns gegen eine weitere visuelle Komponente in der Kartenansicht entschieden, wie die der farbigen Verbindungslinien / Relations.
 
-Screenshot: Lacune Eintrag mit Verweis? Hier oder nach dem 1. Absatz?
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/9c53cc44bf2d36bb9e57942445caf57e9a0ed8ee/wiki/relation/Lacune_Screenshot_Relations_Siehe%20auch_03.png" alt="Ausschnitt: Eintrag zu Claire Waldoff mit Button zu einem weiteren Eintrag zu Claire Waldoff" width="50%" height="auto">
 
+_Screenshot: Eintrag auf Lacune mit Button "Siehe auch"_
 
 ---
 
