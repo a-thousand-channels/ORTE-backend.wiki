@@ -30,15 +30,15 @@ Have fun mapping 🙂🎊
 
 [[Wie kann ich Video hinzufügen? 🎥]]
 
-## 3. Mit Daten arbeiten / Daten strukturieren
+## 3. How to structure your database
 
 [[Layer 📑]]
 
-[[Annotation / Anmerkung 💬]]
+[[Annotations 💬]]
 
-[[Cluster 🌼]]
+[[Clusters 🌼]]
 
-[[Relation / Verbindung ➰]]
+[[Relations ➰]]
 
 ## 4. Daten Importieren + Exportieren
 
@@ -62,9 +62,9 @@ Have fun mapping 🙂🎊
 
 [[How do I create a map? 🌎]]
 
-[[How do I create a layer? 📂]]
+[[How do I create a layer? 🗂]]
 
-[[How can I map a place?]]
+[[How can I map a place? 📍]]
 
 ## 2. Pictures, Audio, Video
 
@@ -73,3 +73,26 @@ Have fun mapping 🙂🎊
 [[How can I add audio? 🎙]]
 
 [[How can I add video? 🎥]]
+
+## 3. Mit Daten arbeiten / Daten strukturieren
+
+[[Layer 📑]]
+
+[[Annotations 💬]]
+
+[[Cluster 🌼]]
+
+[[Relations ➰]]
+
+## 4. Data Import
+
+[[Manually import of data ]]
+
+[[Import a CSV database]]
+
+[[Import images]]
+
+## 5. Data Export
+
+[[Data Export]]
+
