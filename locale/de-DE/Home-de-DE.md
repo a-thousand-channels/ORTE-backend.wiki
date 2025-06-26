@@ -14,14 +14,13 @@ Wenn Du auf das 'i' gehst oder mit der Mouse darüber fährst, springt ein Komme
 
 Viel Spaß beim Mappen 🙂🎊
 
-
 ## 1. Erste Schritte, eine Karte zu erstellen
 
-[[Wie erstelle ich eine Karte? 🌎]]
+[[Wie erstelle ich eine Karte? 🌎|Wie erstelle ich eine Karte? 🌎-de-DE]]
 
-[[Wie erstelle ich einen Layer? 🗂]]
+[[Wie erstelle ich einen Layer? 🗂|Wie erstelle ich einen Layer? 🗂-de-DE]]
 
-[[Wie kann ich einen Ort kartieren? 📍]]
+[[Wie kann ich einen Ort kartieren? 📍|Wie kann ich einen Ort kartieren? 📍-de-DE]]
 
 ## 2. Bilder, Audio, Video
 
@@ -33,13 +32,13 @@ Viel Spaß beim Mappen 🙂🎊
 
 ## 3. Mit Daten arbeiten / Daten strukturieren
 
-[[Layer 📑]]
+[[Layer 📑|Layer 📑-de-DE]]
 
-[[Annotation / Anmerkung 💬]]
+[[Annotation / Anmerkung 💬|Annotation / Anmerkung 💬-de-DE]]
 
-[[Cluster 🌼]]
+[[Cluster 🌼|Cluster 🌼-de-DE]]
 
-[[Relation / Verbindung ➰]]
+[[Relation / Verbindung ➰|Relation / Verbindung ➰-de-DE]]
 
 ## 4. Daten Importieren + Exportieren
 
@@ -49,7 +48,6 @@ Viel Spaß beim Mappen 🙂🎊
 
 [[Bilder importieren]]
 
-
 ## 5. Daten Exportieren
 
-[[Daten exportieren]]
+[[Daten exportieren|Daten exportieren-de-DE]]
