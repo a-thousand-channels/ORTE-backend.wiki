@@ -34,9 +34,9 @@ Zusätzlich zu den farbigen Verbindungslinien bieten die Einträge Verweise auf 
 
 <img width="405" alt="FGTQ_Screenshot_fuer Wiki_Relations_01" src="https://github.com/user-attachments/assets/179e2566-404f-4af0-b34b-4e42cab113d1" />
 
-Screenshot FGTQ Eintrag mit Verweisen
+_Screenshot: Eintrag auf "From Gay To Queer" mit Verweisen_
 
-Auch für die Lacune Map zu lesbischem* Leben in Hamburg wurden Relations gesetzt. Am Ende eines Beitrages gibt es dann als Button einen Verweis auf einen weiteren Eintrag.
+Auch für die [Lacune Map](https://lacune-map.de/) zu lesbischem* Leben in Hamburg wurden Relations gesetzt. Am Ende eines Beitrages gibt es dann als Button einen Verweis auf einen weiteren Eintrag.
 
 Die Lacune Map wir durch Layer gegliedert: 
 * in thematische , farbig unterschiedene Bereiche (Biografisches, Kunst und Kultur, Medien etc.) und 
@@ -44,7 +44,7 @@ Die Lacune Map wir durch Layer gegliedert:
 
 Auch auf Grund dieser bereits unterschiedlichen visuellen Übersetzungen von Inhalt und Form haben wir uns gegen eine weitere visuelle Komponente in der Kartenansicht entschieden, wie die der farbigen Verbindungslinien / Relations wie sie auf der Karte From Gay To Queer zum Einsatz kommt.
 
-Screenshot Lacune Eintrag mit Verweis? Hier oder nach dem 1. Absatz?
+Screenshot: Lacune Eintrag mit Verweis? Hier oder nach dem 1. Absatz?
 
 
 ---
