@@ -26,7 +26,7 @@ Im Layer wurden unter den Einstellungen f체r Relations folgende Optionen ausgew�
 Die Relations / Verbindungslinien werden gebogen dargestellt.
 F체r die Farbgebung wurde als Default-Wert random colored ausgew채hlt.
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/4b9e171f04dee0aba369925f717b69abfa067d01/wiki/relation/FGTQ_Screenshot_Orte_backend_Layer_relations_01.png" alt="Ansicht im Orte Backend mit Einstellungen f체r die Darstellung und Farben der Linien" width="50%" height="auto">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/4b9e171f04dee0aba369925f717b69abfa067d01/wiki/relation/FGTQ_Screenshot_Orte_backend_Layer_relations_01.png" alt="Ansicht im Orte Backend mit Einstellungen f체r die Darstellung und Farben der Linien" width="80%" height="auto">
 
 _Screenshot: Einstellungen f체r Relations unter Layer im Orte backend von A Thousand Channels_
 
