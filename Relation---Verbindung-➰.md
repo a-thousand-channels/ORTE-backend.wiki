@@ -11,7 +11,7 @@ Das sind Beispiele, die wir zur Veranschaulichung erfunden haben. Sie sind inspi
 
 Für die Darstellung und Visualisierung im Frontend haben wir bisher mit zwei verschiedenen Umsetzungen gearbeitet.
 
-Auf der Karte „“ werden die Relations / Verbindungen als farbige, gebogene Linien angezeigt, die Einträge miteinander verbinden. 
+Auf der Karte [From Gay To Queer](https://from-gay-to-queer.net/) werden die Relations / Verbindungen als farbige, gebogene Linien angezeigt, die Einträge miteinander verbinden. 
 Für die Karte wurden 2021 in dem Projekt „Intersections und Constellations“ 7 qualitative Interviews geführt mit Protagonist*innen, die in den 1990er Jahren in Bremen in schwulen, lesbischen und queeren Kontexten aktiv waren. Die Idee war, die unterschiedlichen Zugänge, Verortungen und Perspektiven miteinander in Bezug zu setzen und so eine Erzählung über Verbindungen, Konstellationen und Netzwerke zu schaffen.
 
 Screenshot FGTQ mit Verbindungslinien?
