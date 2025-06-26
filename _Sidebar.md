@@ -1,7 +1,7 @@
 
 --
-# **[[English|Home]]**
-# ** [[deutsch|Home-de-DE]]**
+# **[[english|Home]]**
+# [[deutsch|Home-de-DE]]
 ## 1. Erste Schritte 🗺️
 ### [[Wie erstelle ich eine Karte? 🌎]]
 ### [[Wie erstelle ich einen Layer? 🗂]]
