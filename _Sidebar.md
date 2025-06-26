@@ -1,4 +1,5 @@
 English -> 🇬🇧 [[Home EN]]
+[[Home-de-DE|deutsch]] | [[Home|english]]
 --
 # **[[Home]]**
 ## 1. Erste Schritte 🗺️
