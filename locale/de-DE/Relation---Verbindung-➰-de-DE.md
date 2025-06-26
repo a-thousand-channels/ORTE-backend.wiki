@@ -14,13 +14,23 @@ Für die Darstellung und Visualisierung im Frontend haben wir bisher mit zwei ve
 Auf der Karte [From Gay To Queer](https://from-gay-to-queer.net/) werden die Relations / Verbindungen als farbige, gebogene Linien angezeigt, die Einträge miteinander verbinden. 
 Für die Karte wurden 2021 in dem Projekt „Intersections und Constellations“ 7 qualitative Interviews geführt mit Protagonist*innen, die in den 1990er Jahren in Bremen in schwulen, lesbischen und queeren Kontexten aktiv waren. Die Idee war, die unterschiedlichen Zugänge, Verortungen und Perspektiven miteinander in Bezug zu setzen und so eine Erzählung über Verbindungen, Konstellationen und Netzwerke zu schaffen.
 
-Screenshot FGTQ mit Verbindungslinien?
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/0ce642dd6082addd0b74e762649131a9bf92f378/wiki/relation/FGTQ_Screenshot_Relations_01.png" alt="Kartenausschnitt mit farbigen Punkten und Verbindungslinien" width="40%" height="auto">
+
+__Screenshot: Kartenausschnitt aus „From Gay To Queer“ mit Relations__
+
+Angezeigt werden die Verbindungslinien zwischen Einträgen / Orten aus allen Layern.
+
+Im Layer wurden unter den Einstellungen für Relations folgende Optionen ausgewählt, siehe auch den folgenden Screenshot.
+Die Relations / Verbindungslinien werden gebogen dargestellt.
+Für die Farbgebung wurde als Default-Wert random colored ausgewählt.
+
+__Screenshot: Einstellungen für Relations unter Layer im Orte backend von A Thousand Channels__
 
 Zusätzlich zu den farbigen Verbindungslinien bieten die Einträge Verweise auf weitere Orte und Ereignissen (See also…, Jump to …),, die in dem Eintrag erwähnt werden. Dies können Einträge zu derselben Person sein, aber auch Einträge zu anderen Personen, die von denselben Orten und Ereignissen erzählen.
 
 <img width="405" alt="FGTQ_Screenshot_fuer Wiki_Relations_01" src="https://github.com/user-attachments/assets/179e2566-404f-4af0-b34b-4e42cab113d1" />
 
-Screenshot FGTQ Eintrag mit Verweisen?
+Screenshot FGTQ Eintrag mit Verweisen
 
 Auch für die Lacune Map zu lesbischem* Leben in Hamburg wurden Relations gesetzt. Am Ende eines Beitrages gibt es dann als Button einen Verweis auf einen weiteren Eintrag.
 
