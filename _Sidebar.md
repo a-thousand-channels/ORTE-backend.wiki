@@ -9,7 +9,7 @@
 ### [[How can I add images? 📷]]
 ### [[How can I add audio? 🎙]]
 ### [[How can I add video? 🎥]]
-## 3. How to structure your Database
+## 3. How to structure your Database 🗃️
 ### [[Layers 📑]]
 ### [[Annotations 💬]]
 ### [[Clusters 🌼]]
