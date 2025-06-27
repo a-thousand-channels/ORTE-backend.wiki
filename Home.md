@@ -30,13 +30,13 @@ Have fun mapping 🙂🎊
 
 [[How can I add video? 🎥]]
 
-## 3. Mit Daten arbeiten / Daten strukturieren
+## 3. How can I structure my database
 
-[[Layer 📑]]
+[[Layers 📑]]
 
 [[Annotations 💬]]
 
-[[Cluster 🌼]]
+[[Clusters 🌼]]
 
 [[Relations ➰]]
 
