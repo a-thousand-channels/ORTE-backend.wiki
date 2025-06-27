@@ -2,9 +2,9 @@
 
 _❗️Es ist notwendig, für Deine Karte mindestens einen Layer anzulegen. Erst danach kannst Du Orte / Point of Interests erstellen und weiteres Material – Bilder, Audio, Video – hinzufügen._
 
-_❗️Wenn Du für Deine Karte nicht mit mehreren Layern arbeiten möchtest, kann der Layer auch den gleichen Namen wie die Karte haben._
-
 Um einen ersten Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
+
+_❗️Wenn Du für Deine Karte nicht mit mehreren Layern arbeiten möchtest, kann der Layer auch den gleichen Namen wie die Karte haben._
 
 ---
 
