@@ -12,7 +12,7 @@ _❗️Wenn Du für Deine Karte nicht mit mehreren Layern arbeiten möchtest, ka
 
 ---
 
-Um weitere Layer anzulegen, musst Du nur noch rechts auf das '+' Zeichen gehen.
+Um weitere Layer anzulegen, musst Du nur noch rechts auf das Plus-Zeichen ('+') gehen.
 
 ---
 
