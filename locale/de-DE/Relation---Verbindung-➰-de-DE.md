@@ -54,6 +54,8 @@ _Screenshot: Eintrag auf Lacune mit Button "Siehe auch"_
 
 **Relations anzeigen im Orte-Backend**
 
+Über das Menü rechts oben unter dem Sternchen wird die Kartenansicht im ORTE Backend verwaltet. Die Anzeige der Relations als Verbindungslinien kann dort dazu oder weggeklickt werden:
+
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/cef136217f439ed88032ee4be3b13211a2a12a25/wiki/relation/relations_display_menu.gif)
 
 
