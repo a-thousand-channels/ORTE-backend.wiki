@@ -52,7 +52,7 @@ _Screenshot: Eintrag auf Lacune mit Button "Siehe auch"_
 
 ---
 
-**Relations anzeigen im Orte-Backend**
+**Relations anzeigen im ORTE Backend**
 
 Über das Menü rechts oben unter dem Sternchen wird die Kartenansicht im ORTE Backend verwaltet. Die Anzeige der Relations als Verbindungslinien kann dort dazu oder weggeklickt werden:
 
@@ -61,7 +61,22 @@ _Screenshot: Eintrag auf Lacune mit Button "Siehe auch"_
 
 ---
 
-**Wie kann ich Relations zwischen zwei Orte angeben?**
+**Wie kann ich Relations zwischen zwei Orte anlegen?**
+
+Es gibt verschiedene Wege, um Relations zwischen Orten anzulegen.
+
+Nachdem ein Ort angelegt wurde, wird entweder 
+* über Anklicken des Markers in der Karte oder 
+* des Titels in der Übersicht der Orte im Layer 
+ein Pop-Up Fenster aufgerufen.
+
+Hier gibt es die Möglichkeit über den Button + Add a relation to another place eine Verbindung zu einem anderen Ort anzulegen.
+Durch Anklicken des Buttons wird ein weiteres Fenster aufgerufen. Über ein Dropdown Menü kann ein Ort für eine Verbindung ausgewählt werden. Mit Klick auf den Button Create Relation wird die Relation erstellt.
+
+Alternativ können neue Relations über die Überblicks-Ansichten der Layer oder Orte innerhalb eines Layers angelegt werden.
+Über die Ansicht der Layer können alle Relations in der Karte angezeigt werden.
+Über die Ansicht aller Orte / Einträge in einem Layer können alle Relations angezeigt werden, die Orte innerhalb des Layers verbinden, aber auch die Verbindungen mit Orten aus anderen Layern.
+In beiden Fällen können über den Button + New Relation neue Relations angelegt werden.
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/cef136217f439ed88032ee4be3b13211a2a12a25/wiki/relation/Create%20relation_places%20menu.gif)
 
