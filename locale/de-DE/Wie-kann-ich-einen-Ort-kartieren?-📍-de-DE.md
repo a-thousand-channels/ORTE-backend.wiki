@@ -15,5 +15,5 @@ _Je genauer Du den Ort über die Adresse – Straße, Hausnummer, Postleitzahl, 
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/1d4e08f3328be25b691c01d13195d8b4086a762a/wiki/orte/Map%20a%20place%20on%20the%20Map.png" alt="Map a place on the Map.png" width="75%" height="auto">
 
-**Mit einem Doppelklick kannst du auch direkt auf der in der Karte und so genau wie möglich einen Punkt in der Karte mappen.**
+Mit einem Doppelklick kannst du auch direkt auf der in der Karte und so genau wie möglich einen Punkt in der Karte mappen.
 
