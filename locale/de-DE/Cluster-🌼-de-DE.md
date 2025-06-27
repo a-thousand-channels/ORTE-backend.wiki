@@ -27,7 +27,7 @@ Aus einem einfachen Marker für einen Ort wird ein Punkt mit mehreren Zacken, we
 
 Für Zigzag cluster gibt es derzeit 4 Symbole / Icons. Sie generieren sich aus der Anzahl von Einträgen für einen Ort / Place bzw. der Häufigkeit von eingegebenen Geo-Daten oder Adressen. Oder sie generieren sich beim Heraus-zoomen aus der Karte aus der Summe von Orten / Places, die zu einem Cluster gruppiert werden.
 
-! Je mehr Einträge zu einem Ort oder je weiter aus der Karte gezoomt wird, desto mehr Zacken – oder auch (Sonnen-) Strahlen – werden angezeigt.
+❗ Je mehr Einträge zu einem Ort oder je weiter aus der Karte gezoomt wird, desto mehr Zacken – oder auch (Sonnen-) Strahlen – werden angezeigt.
 
 Mit Zigzag clustern arbeiten wir auf der Lacune Map. 
 Dort werden nur die Einträge zu einem Cluster gruppiert,  die einem Layer (und damit einem Thema, einem Bereich, einer Kategorie) farblich zugeordnet sind. Am selben Ort / Place können Einträge aus anderen Layern sein, die farblich oder hier auch in der Form des Markers unterschieden werden. Diese werden dann neben bzw. überlappend als einzelne Marker oder im Fall mehrerer Einträge auch als Cluster angezeigt.
