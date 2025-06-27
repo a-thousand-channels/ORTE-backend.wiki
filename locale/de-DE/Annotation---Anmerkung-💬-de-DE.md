@@ -17,7 +17,7 @@ Natürlich können im 2. Beispiel auch mehrere Anmerkungen für die erzählenden
 ---
 **Wie kann ich Annotations zu einem Ort einfügen?**
 
-Annotations können bei der jeweiligen Orten z.B. im Pop-Up Vorschau angesehen (mit einen kleinen quote 💬 symbol markiert) oder auch weitere dazu eingefügt werden (über den Button "+Add another annotation") 
+Annotations können bei der jeweiligen Orten z.B. im Pop-Up Vorschau angesehen (mit einen kleinen quote 💬 symbol markiert) oder auch weitere dazu (über den Button "+Add another annotation") eingefügt werden. 
 
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/417e6981e7a6ebe5934ed6b685077f5a9f5aa25c/wiki/annotation/Add%20annotation_Ort.gif)
