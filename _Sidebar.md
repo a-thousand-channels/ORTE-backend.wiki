@@ -10,10 +10,10 @@
 ### [[How can I add audio? 🎙]]
 ### [[How can I add video? 🎥]]
 ## 3. How to structure your Database
-### [[Layer 📑]]
-### [[Annotation / Anmerkung 💬]]
-### [[Cluster 🌼]]
-### [[Relation / Verbindung ➰]]
+### [[Layers 📑]]
+### [[Annotations 💬]]
+### [[Clusters 🌼]]
+### [[Relations ➰]]
 ## 4. Data Import ⬇️
 ### [[Manually import of data ]]
 ### [[Import a CSV database]]
