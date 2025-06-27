@@ -23,6 +23,6 @@ Annotations können über das Popup Fenster eines Ortes angesehen werden (mit ei
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/417e6981e7a6ebe5934ed6b685077f5a9f5aa25c/wiki/annotation/Add%20annotation_Ort.gif)
 
 
-Tipp: Auf der Karte gibt es bereits viele Einträge oder Orte gibt und du weißt nicht genau, wo der Punkt auf der Karte, den du gerade suchst? Dann kann es hilfreich sein, über die Ansicht aller Orte durch die Einträge zu scrollen, um schneller einen spezifischen Ort zu finden.
+Tipp: Auf der Karte gibt es bereits viele Einträge und du weißt nicht genau, wo der Punkt auf der Karte ist, den du gerade suchst? Dann kann es hilfreich sein, über die Ansicht aller Orte durch die Einträge zu scrollen, um schneller einen spezifischen Ort zu finden.
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/417e6981e7a6ebe5934ed6b685077f5a9f5aa25c/wiki/annotation/Annotations%20Places_Menu.gif)
