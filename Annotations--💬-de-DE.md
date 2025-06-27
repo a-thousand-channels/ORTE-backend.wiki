@@ -12,7 +12,7 @@ Natürlich können im 2. Beispiel auch mehrere Anmerkungen für die erzählenden
 ![]()
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/46f4371ed4aea1fed7596b1388422546c59ef2a8/wiki/annotation/Screenshot%20Annotations.png" alt="wiki/annotation/Screenshot Annotations + relations.png" width="70%" height="auto">
 
->Anmerkungen können eine gute Funktion sein, um verschiedene Perspektiven auf und Erzählungen von einem Ort oder Ereignis darzustellen.
+Anmerkungen können eine gute Funktion sein, um verschiedene Perspektiven auf und Erzählungen von einem Ort oder Ereignis darzustellen.
 
 ---
 **Wie kann ich Annotations zu einem Ort einfügen?**
