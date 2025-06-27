@@ -1,6 +1,6 @@
 Sobald Du einen Layer angelegt hast, kannst Du beginnen, Orte einzutragen.
 
-🌺 _Als Kartenhintergrund im Backend arbeiten wir mit Open Street Maps._
+🌺 _Als Kartenhintergrund im Backend arbeiten wir mit Open Street Maps und einer Satellitenkarte._
 
 Um einen Ort anzulegen, gehst Du links auf den dritten Block mit der Suchlupe. 
 
