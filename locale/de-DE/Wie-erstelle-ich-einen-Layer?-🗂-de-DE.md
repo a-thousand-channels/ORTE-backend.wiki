@@ -2,7 +2,7 @@ Layer können Deine Karte thematisch, zeitlich, räumlich strukturieren, wenn Du
 
 ❗️Es ist notwendig, für Deine Karte mindestens einen Layer anzulegen. Erst danach kannst Du Orte erstellen und weiteres Material – Bilder, Audio, Video – hinzufügen.
 
-Um einen ersten Layer anzulegen, klicke auf den Balken '+ Create a layer for this map'.
+Um einen ersten Layer anzulegen, klicke auf den Button '+ Create a layer for this map'.
 
 ❗️Wenn Du für Deine Karte nicht mit mehreren Layern arbeiten möchtest, kann der Layer auch den gleichen Namen wie die Karte haben.
 
