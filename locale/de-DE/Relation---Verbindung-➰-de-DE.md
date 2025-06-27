@@ -70,7 +70,7 @@ Nachdem ein Ort angelegt wurde, wird entweder
 * des Titels in der Übersicht der Orte im Layer 
 ein Pop-Up Fenster aufgerufen.
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/relation/Ort%20Pop-Up%20Ansicht.png" alt="Ort Pop-Up Ansicht.png" width="45%" height="auto">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/relation/Ort%20Pop-Up%20Ansicht.png" alt="Ort Pop-Up Ansicht.png" width="55%" height="auto">
 
 
 Hier gibt es die Möglichkeit über den Button + Add a relation to another place eine Verbindung zu einem anderen Ort anzulegen.
