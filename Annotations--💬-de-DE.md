@@ -17,12 +17,12 @@ Natürlich können im 2. Beispiel auch mehrere Anmerkungen für die erzählenden
 ---
 **Wie kann ich Annotations zu einem Ort einfügen?**
 
-Annotations können bei der jeweiligen Orten z.B. im Pop-Up Vorschau angesehen (mit einen kleinen quote 💬 symbol markiert) oder auch weitere dazu (über den Button "+Add another annotation") eingefügt werden. 
+Annotations können über das Popup Fenster eines Ortes angesehen werden (mit einen kleinen Quote Symbol 💬markiert). Über den Button "+ Add another annotation" können weitere Anmerkungen / Annotations eingefügt werden. 
 
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/417e6981e7a6ebe5934ed6b685077f5a9f5aa25c/wiki/annotation/Add%20annotation_Ort.gif)
 
 
-Tipp: Wenn auf deine Karte bereits viele Einträge oder Orte gibt, und du nicht genau weisst wo der Punkt auf der Karte liegt der dir gerade suchst, kannst es hilfreich sein über der gesamte Places Ansicht durch alle Orte zu scrollen um schneller einen spezifischen Ort zu finden.
+Tipp: Auf der Karte gibt es bereits viele Einträge oder Orte gibt und du weißt nicht genau, wo der Punkt auf der Karte, den du gerade suchst? Dann kann es hilfreich sein, über die Ansicht aller Orte durch die Einträge zu scrollen, um schneller einen spezifischen Ort zu finden.
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/417e6981e7a6ebe5934ed6b685077f5a9f5aa25c/wiki/annotation/Annotations%20Places_Menu.gif)
