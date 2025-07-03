@@ -44,7 +44,7 @@ Viel Spaß beim Mappen 🙂🎊
 
 [[Daten manuell importieren  🪚]]
 
-[[Daten importieren mit CSV ⛓️ |Daten importieren mit CSV ⛓️-de-DE]]]]
+[[Daten importieren mit CSV ⛓️ |Daten importieren mit CSV ⛓️-de-DE]]
 
 [[Bilder importieren 🌉]]
 
