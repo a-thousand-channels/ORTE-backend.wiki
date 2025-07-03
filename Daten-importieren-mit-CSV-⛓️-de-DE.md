@@ -16,7 +16,11 @@ Diese Daten können für eine bestimmte Karten-Ebene („layer“) importiert we
 ❗️ Das Format der CSV Datei muss UTF-8 sein, und kann als Trennzeichen Komma, Semikolon oder Tab habem.
 
 
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20menu.png)
+
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20menu.png" alt="import menu.png" width="50%" height="auto">
+
+
+
 
 
 Die Importfunktion bietet folgende Features:
