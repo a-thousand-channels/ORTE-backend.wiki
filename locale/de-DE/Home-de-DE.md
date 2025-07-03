@@ -22,7 +22,7 @@ Viel Spaß beim Mappen 🙂🎊
 
 [[Wie kann ich einen Ort kartieren? 📍|Wie kann ich einen Ort kartieren? 📍-de-DE]]
 
-## 2. Bilder, Audio, Video // Wie kann ich Medien hinzufügen?
+## 2. Wie kann ich Medien hinzufügen?
 
 [[Wie kann ich Bilder hinzufügen? 📷]]
 
@@ -40,7 +40,7 @@ Viel Spaß beim Mappen 🙂🎊
 
 [[mit Relations ➰|Relations ➰-de-DE]]
 
-## 4. Daten Importieren // Wie kann ich Daten importieren?
+## 4. Wie kann ich Daten importieren?
 
 [[Daten manuell importieren  🪚]]
 
