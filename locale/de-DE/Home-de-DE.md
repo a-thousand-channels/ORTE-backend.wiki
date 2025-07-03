@@ -42,12 +42,12 @@ Viel Spaß beim Mappen 🙂🎊
 
 ## 4. Daten Importieren // Wie kann ich Daten importieren?
 
-[[Manueller import]]
+[[Daten manuell importieren  🪚]]
 
-[[Import CSV Dateien]]
+[[Daten importieren mit CSV ⛓️ |Daten importieren mit CSV ⛓️-de-DE]]]]
 
-[[Bilder importieren]]
+[[Bilder importieren 🌉]]
 
-## 5. Daten Exportieren // Wie kann ich Daten exportieren?
+## Wie kann ich Daten exportieren?
 
 [[Daten exportieren|Daten exportieren-de-DE]]
