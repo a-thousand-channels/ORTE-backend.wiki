@@ -48,6 +48,6 @@ Viel Spaß beim Mappen 🙂🎊
 
 [[Bilder importieren 🌉]]
 
-## Wie kann ich Daten exportieren?
+## 5. Wie kann ich Daten exportieren?
 
 [[Daten exportieren|Daten exportieren-de-DE]]
