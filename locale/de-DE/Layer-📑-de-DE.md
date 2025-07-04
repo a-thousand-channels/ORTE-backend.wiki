@@ -8,6 +8,9 @@ Eine einfache Form für eine Struktur kann sein, Orte bzw. Einträge zu kategori
 
 * Mehrere Personen erzählen von ihrem queeren Leben in einer Stadt oder ihren Erinnerungen an einen queeren Ort. Eine mögliche Struktur ist dann, für jede Person einen Layer anzulegen.
 
+Über das Dropdown Menü ‚Select a layer …‘ können alle bisher angelegten Layer angezeigt und ausgewählt werden.
+Der Screenshot zeigt am Beispiel der Lacune Map eine thematische Gliederung der Orte über Layer.
+
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/c7a66dbc0a4c8147f84a9c2d62b4934670b911a4/wiki/layer/layers_fgtq_orte.png)
 
 _Screenshot A Thousand Channels: ORTE Backend, Anzeige der Layer über das Dropdown Menü_
