@@ -8,6 +8,8 @@ Eine einfache Form für eine Struktur kann sein, Orte bzw. Einträge zu kategori
 
 * Mehrere Personen erzählen von ihrem queeren Leben in einer Stadt oder ihren Erinnerungen an einen queeren Ort. Eine mögliche Struktur ist dann, für jede Person einen Layer anzulegen.
 
+---
+
 Über das Dropdown Menü ‚Select a layer …‘ können alle bisher angelegten Layer angezeigt und ausgewählt werden.
 Der Screenshot zeigt am Beispiel der Lacune Map eine thematische Gliederung der Orte über Layer.
 
