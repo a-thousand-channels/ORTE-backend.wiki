@@ -17,7 +17,7 @@ Diese Daten können für eine bestimmte Karten-Ebene („layer“) importiert we
 
 
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20menu.png" alt="import menu.png" width="50%" height="auto">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20menu.png" alt="import menu.png" width="75%" height="auto">
 
 
 
@@ -33,26 +33,29 @@ Mit dem Mapping ist es möglich, einzelne Spalten in der CSV Datei manuell den F
 Im Mapping können auch automatische Datenanpassungen („Parser“) einem Feld zugeordnet werden. Etwa wenn das Datumsformat angepasst werden muss, damit sie für das Format in der Datenbank entsprechen. Zum Beispiel wenn das Datum in der Tabelle im europäischen Format 1.12.2025 („dd.mm.yyyy“) gespeichert ist, muss das Datum in das interne Speicherformat konvertiert werden. Gleiches gilt für das us-amerikanische Format 12/1/2025 („mm/dd/yyyy“). Wenn die Geokoordinaten eines Ortes in einer Spalte definiert sind („Lat, Lon“) dann lassen sich deren Bestandteile in zwei Werte („Lat“ und „Lon“) aufsplitten. 
 Auch ist es möglich, in Tags das Hash-Zeichen („#“) automatisch zu entfernen, dass Tags in der Datenbank ohne Hash gespeichert werden.
 
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20available%20parsers.png)
+
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20available%20parsers.png" alt="import available parsers.png" width="75%" height="auto">
 
 
 ## Speicherung der Mappings 
 Ein Mapping kann unter einem passenden Namen gespeichert und bei sich wiederholenden Imports wieder genutzt werden.
 
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20mapping%20column%20names.png)
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20mapping%20column%20names.png" alt="import mapping column names.png" width="75%" height="auto">
 
 ## Dupletten Kontrolle
 Im Mapping können bestimmte Felder als Schlüsselfelder („key“) definiert werden, damit lässt sich das Überschreiben von bestehenden Einträgen verhindern. 
 
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/invalid%20entries.png)
 
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/invalid%20entries.png" alt="import entries.png" width="75%" height="auto">
 
 ## Gültigkeitsüberprüfung
 In allen Schritten des Imports wird die Gültigkeit der Daten bzw. deren Importierbarkeit überprüft. Bei Einträgen, die bereits in der Datenbank vorhanden sind, wird eine Warnung ausgegeben. Diese Einträge können aber auch durch Aktivierung der Option „Overwrite“ überschrieben bzw. aktualisiert werden.
 
 
 
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20mapping%20succsesful.png)
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20mapping%20succsesful.png" alt=import mapping successful.png" width="75%" height="auto"
+
+
 ## ...was nicht geht
 Mit der Import-Funktion ist es derzeit nicht möglich mehrere Bilder oder Audiodateien und deren Zuordnung zu Orten zu importieren. Ebenfalls ist es nicht möglich Annotationen oder Relationen zu importieren. Wenn ihr diese Funktionen vermisst, gebt uns Bescheid, und wir überlegen gemeinsam was zu tun wäre. Vielleicht habt ihr auch selber Kapazitäten, diese Features dazu zu bauen.
 
