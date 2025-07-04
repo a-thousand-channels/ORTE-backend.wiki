@@ -53,7 +53,7 @@ In allen Schritten des Imports wird die Gültigkeit der Daten bzw. deren Importi
 
 
 
-<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20mapping%20succsesful.png" alt=import mapping successful.png" width="75%" height="auto">
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7b188fcc0c3f135eaa9accd9a3a27bb7298eea0f/wiki/import/import%20mapping%20succsesful.png" alt="import mapping successful.png" width="75%" height="auto">
 
 
 ## ...was nicht geht
