@@ -36,7 +36,7 @@ Viel Spaß beim Mappen 🙂🎊
 
 [[... mit Clustern 🌼|Clusters 🌼-de-DE]]
 
-[[... mit Annotationen 💬|Annotations 💬-de-DE]]
+[[... mit Annotations 💬|Annotations 💬-de-DE]]
 
 [[... mit Relations ➰|Relations ➰-de-DE]]
 
