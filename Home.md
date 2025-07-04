@@ -52,5 +52,5 @@ Have fun mapping 🙂🎊
 
 [[Data Export]]
 
-[[How can I view the Map to go package? 🧳]]
+[[How can I view the Map to go package?  🧳]]
 
