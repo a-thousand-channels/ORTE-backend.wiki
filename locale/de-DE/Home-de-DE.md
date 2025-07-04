@@ -26,9 +26,9 @@ Viel Spaß beim Mappen 🙂🎊
 
 [[Wie kann ich Bilder hinzufügen? 📷|Wie kann ich Bilder hinzufügen? 📷-de-DE]]
 
-[[Wie kann ich Audio hinzufügen? 🎙|Wie kann ich Audio hinzufügen? 🎙]]
+[[Wie kann ich Audio hinzufügen? 🎙|Wie kann ich Audio hinzufügen? 🎙-de-DE]]
 
-[[Wie kann ich Video hinzufügen? 🎥|Wie kann ich Video hinzufügen? 🎥]]
+[[Wie kann ich Video hinzufügen? 🎥|Wie kann ich Video hinzufügen? 🎥-de-DE]]
 
 ## 3. Wie kann ich Daten strukturieren...?
 
