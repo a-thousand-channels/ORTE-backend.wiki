@@ -1,3 +1,7 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/3.datenstrukturieren.png)
+
+# ... mit Clustern 🌼
+
 Mehrere Marker für einen Ort / Place können sich zu Clustern gruppieren.
 
 Dies ist der Fall, wenn es zu einem Ort / Place mehrere Einträge gibt, also mehrere Einträge mit den gleichen oder auch eng beiananderliegenden Geodaten oder Adressen.
