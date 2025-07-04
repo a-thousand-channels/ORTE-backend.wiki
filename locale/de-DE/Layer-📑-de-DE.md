@@ -17,6 +17,10 @@ Der Screenshot zeigt am Beispiel der Lacune Map eine thematische Gliederung der 
 
 _Screenshot A Thousand Channels: ORTE Backend, Anzeige der Layer über das Dropdown Menü_
 
+---
+
+Über das Icon Layer wird eine Übersicht der Layer angezeigt mit der Möglichkeit, sie zu bearbeiten über den Bearbeitungs-Stift.
+Siehe dazu auch ["Wie erstelle ich einen Layer?"](https://github.com/a-thousand-channels/ORTE-backend/wiki/Wie-erstelle-ich-einen-Layer%3F-%F0%9F%97%82-de-DE).
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/07203b2a8873a3ac4dff717027d940053186b6b7/wiki/layer/Layers.png" alt="Layers.png" width="100%" height="auto">
 
