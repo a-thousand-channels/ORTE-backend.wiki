@@ -36,9 +36,9 @@ Viel Spaß beim Mappen 🙂🎊
 
 [[... mit Clustern 🌼|Cluster 🌼 de DE]]
 
-[[... mit Annotations 💬|Annotations 💬-de-DE]]
+[[... mit Annotations 💬|Annotations 💬 de DE]]
 
-[[... mit Relations ➰|Relations ➰-de-DE]]
+[[... mit Relations ➰|Relations ➰‐de‐DE]]
 
 ## 4. Wie kann ich Daten importieren?
 
