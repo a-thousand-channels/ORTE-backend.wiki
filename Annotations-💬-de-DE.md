@@ -1,3 +1,6 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/3.datenstrukturieren.png)
+
+# ... mit Annotations 💬
 Anmerkungen (Annotations) sind eine Funktion, die zur Verfügung steht, wenn mehrere Aussagen und Beschreibungen zu einem Ort / Eintrag dargestellt und gegliedert werden sollen. 
 Statt mehrere Einträge zu einem Ort zu machen, kann eine beliebige Anzahl von Anmerkungen hinzugefügt werden. 
 
