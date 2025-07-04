@@ -1,3 +1,7 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/24e7127fe044781f2684106f405bee67bc27783d/wiki/Titelbilder/1.ersteschritte.png)
+--
+
+# Wie erstelle ich eine Karte? 🌎
 Wenn Du ORTE backend öffnest, hast Du auf der linken Seite ein Menü mit der Aufforderung "Select a map…". Mit dem Zeichen '+' kannst Du eine Karte erstellen. <br>
 Falls du bereits eine Karte erstellt hast, kannst Du über das '+' weitere Karten hinzufügen.
 
