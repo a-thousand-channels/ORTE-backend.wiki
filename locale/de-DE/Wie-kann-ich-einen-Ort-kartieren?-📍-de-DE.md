@@ -1,3 +1,7 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/1.ersteschritte.png)
+
+# Wie kann ich einen Ort kartieren? 📍
+
 Sobald Du einen Layer angelegt hast, kannst Du beginnen, Orte einzutragen.
 
 🌺 _Als Kartenhintergrund im Backend arbeiten wir mit Open Street Maps und einer Satellitenkarte._
