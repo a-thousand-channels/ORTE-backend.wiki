@@ -34,7 +34,7 @@ Viel Spaß beim Mappen 🙂🎊
 
 [[... mit Layern 📑|Layern 📑 de DE]]
 
-[[... mit Clustern 🌼|Cluster 🌼 de DE]]
+[[... mit Clustern 🌼|Clustern 🌼 de DE]]
 
 [[... mit Annotations 💬|Annotations 💬 de DE]]
 
