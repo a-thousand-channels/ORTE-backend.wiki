@@ -7,6 +7,8 @@ Die Importfunktion für unser Backend kann sowohl für den Import neuer Daten, a
 
 Diese Daten können für eine bestimmte Karten-Ebene („layer“) importiert werden, oder für eine ganze Karte. Da jeder Ort in der Karte einem Layer zugeordnet sein muss, ist es sinnvoll, in der CSV-Datei als eigene Spalte einen passenden Layer anzugeben, etwa durch die Angabe der ID („1“) oder des Slug („layername“) des Layers. 
 
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/1fac48f52e12ce53e8cc2fe5e58e23a71d3fe648/wiki/import/import%20button%20map%20%26%20layer%20.jpg)
+
 ❗️Andernfalls wird der Importer Euch fragen, welchem Layer alle Orte der Datei zugeordnet werden sollen. Bevor ihr mit dem import eurer Daten beginnt, muss aus diesen Grund mindesten ein Layer bereits in der Karte angelegt sein.
 
 ❗️ Die Tabelle muss je Eintrag folgende Mindestangaben enthalten: Titel des Eintrags („title“), Geokoordinaten mit Längengrad („lat“) und Breitengrad („lon“) jeweils als eigenes Feld.
