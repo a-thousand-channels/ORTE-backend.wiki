@@ -1,3 +1,6 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/5.datenexportieren.png)
+
+# Daten exportieren 📦
 Im ORTE Backend stehen Dir aktuell folgende Optionen zum Exportieren der Daten zur Verfügung, als
 * CSV
 * JSON
