@@ -1,4 +1,4 @@
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/24e7127fe044781f2684106f405bee67bc27783d/wiki/Titelbilder/1.ersteschritte.png)
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/1.ersteschritte.png)
 --
 
 # Wie erstelle ich eine Karte? 🌎
