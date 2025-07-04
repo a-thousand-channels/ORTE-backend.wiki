@@ -30,15 +30,15 @@ Viel Spaß beim Mappen 🙂🎊
 
 [[Wie kann ich Video hinzufügen? 🎥]]
 
-## 3. Wie kann ich Daten strukturieren?
+## 3. Wie kann ich Daten strukturieren...?
 
-[[mit Layern 📑|Layers 📑-de-DE]]
+[[... mit Layern 📑|Layers 📑-de-DE]]
 
-[[mit Clustern 🌼|Clusters 🌼-de-DE]]
+[[... mit Clustern 🌼|Clusters 🌼-de-DE]]
 
-[[mit Annotationen 💬|Annotations 💬-de-DE]]
+[[... mit Annotationen 💬|Annotations 💬-de-DE]]
 
-[[mit Relations ➰|Relations ➰-de-DE]]
+[[... mit Relations ➰|Relations ➰-de-DE]]
 
 ## 4. Wie kann ich Daten importieren?
 
