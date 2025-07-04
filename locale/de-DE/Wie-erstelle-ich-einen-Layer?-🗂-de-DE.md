@@ -1,3 +1,6 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/1.ersteschritte.png)
+
+# Wie erstelle ich einen Layer? 🗂
 Layer können Deine Karte thematisch, zeitlich, räumlich strukturieren, wenn Du z.B. von verschiedenen Menschen und ihren Geschichten erzählst oder von verschiedenen Zeitebenen, z.B. queerer Subkultur in Deiner Stadt in den 90ern, 2000ern usw.
 
 ❗️Es ist notwendig, für Deine Karte mindestens einen Layer anzulegen. Erst danach kannst Du Orte erstellen und weiteres Material – Bilder, Audio, Video – hinzufügen.
