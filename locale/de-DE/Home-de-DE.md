@@ -32,11 +32,11 @@ Viel Spaß beim Mappen 🙂🎊
 
 ## 3. Wie kann ich Daten strukturieren...?
 
-[[... mit Layern 📑|Layern 📑 de DE]]
+[[... mit Layern 📑|Layern 📑-de-DE]]
 
-[[... mit Clustern 🌼|Clustern 🌼 de DE]]
+[[... mit Clustern 🌼|Clustern 🌼-de-DE]]
 
-[[... mit Annotations 💬|Annotations 💬 de DE]]
+[[... mit Annotations 💬|Annotations 💬-de-DE]]
 
 [[... mit Relations ➰|Relations ➰‐de‐DE]]
 
