@@ -1,3 +1,6 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/4.datenimportieren.png)
+
+# Daten importieren mit CSV ⛓️
 Mit dieser Funktion können strukturierte Daten, die einzelne Orte beschreiben und im CSV-Format https://de.wikipedia.org/wiki/CSV_(Dateiformat) vorliegen, importiert werden. 
 
 Die Importfunktion für unser Backend kann sowohl für den Import neuer Daten, als auch für die Aktualisierung bestehender Daten genutzt werden.
