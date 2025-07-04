@@ -10,9 +10,9 @@ Eine einfache Form für eine Struktur kann sein, Orte bzw. Einträge zu kategori
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/c7a66dbc0a4c8147f84a9c2d62b4934670b911a4/wiki/layer/layers_fgtq_orte.png)
 
-_Screenshot A Thousand Channels: ORTE Backend, Dropdown Menü Layer_
+_Screenshot A Thousand Channels: ORTE Backend, Anzeige der Layer über das Dropdown Menü_
 
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/07203b2a8873a3ac4dff717027d940053186b6b7/wiki/layer/Layers.png" alt="Layers.png" width="100%" height="auto">
 
-Ansicht alle Layer auf einer Karte.
+_Screenshot A Thousand Channels: ORTE Backend, Anzeige der Layer über das Icon Layer_
