@@ -1,3 +1,6 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/3.datenstrukturieren.png)
+
+# ... mit Relations ➰
 Relations / Verbindungen sind eine Funktion, um Bezüge zwischen Orten / Places herzustellen und zu visualisieren.
 
 Dies kann eingesetzt werden, wenn sich eine Person in ihrer Erzählung, Erinnerung auf einen weiteren Ort bezieht, zum Beispiel: „Das war eine Partyreihe, die an verschiedenen Orten stattgefunden hat, auch in der Disco … und in der Kneipe …“
