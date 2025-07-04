@@ -50,4 +50,4 @@ Viel Spaß beim Mappen 🙂🎊
 
 ## 5. Wie kann ich Daten exportieren?
 
-[[Daten exportieren|Daten exportieren-de-DE]]
+[[Daten exportieren 📦 |Daten exportieren 📦-de-DE]]
