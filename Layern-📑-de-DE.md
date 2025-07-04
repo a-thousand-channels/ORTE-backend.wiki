@@ -1,3 +1,7 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/3.datenstrukturieren.png)
+
+# ... mit Layern 📑
+
 Wie bereits beschrieben muß für das Erstellen einer Karte mindestens ein Layer angelegt werden.
 Layer dienen auch dazu, Inhalte für eine Karte thematisch, zeitlich, räumlich zu strukturieren oder zu kategorisieren.
 
