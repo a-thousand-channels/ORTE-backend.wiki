@@ -1,3 +1,6 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/e775367e6f38d613203113296b3541ace4e420ee/wiki/Titelbilder/bannerEN/1.firststeps.png)
+
+# How do I create a Map? 🌎
 When you open the ORTE backend, you have a menu on the left side with the prompt "Select a map...". With the sign '+' you can create a map. <br>
 If you have already created a map, you can add more maps using the '+' sign.
 
