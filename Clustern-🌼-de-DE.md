@@ -42,6 +42,8 @@ Dort werden nur die Einträge zu einem Cluster gruppiert,  die einem Layer (und 
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/ecdbda3654c4317364bcaa82507ffffebd0265a8/wiki/clusters/Lacune_zigzagcluster.png" alt="Lacune_zigzagcluster.png" width="75%" height="auto">
 
+_Screenshot Lacune Map, Zigzag cluster_
+
 ---
 
 **Zigzag cluster w/gradient**
