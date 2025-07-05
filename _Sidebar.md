@@ -15,7 +15,6 @@
 ### [[... with clusters 🌼]]
 ### [[... with relations ➰]]
 ## 4. How can I import data? ⬇️
-### [[Manually import of data 🪚]]
 ### [[Import a CSV database ⛓️]]
 ### [[Import images 🌉]]
 ## 5. How can I export data? ⬆️
