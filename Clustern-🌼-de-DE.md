@@ -20,12 +20,12 @@ Unter den Funktionen / Einstellungen beim Erstellen oder Hinzufügen einer Karte
 
 _Screenshot A Thousand Channels: ORTE Backend, Dropdown Menü zur Auswahl der Darstellung von Clustern_
 
-<img src="https://github.com/user-attachments/assets/fa8c5974-12d7-4360-b560-c452bdc58d5d" alt="A 1000 Channnels_Grafik_Cluster" width="50%" height="auto">
-
 Die folgende Grafik zeigt exemplarisch 3 Darstellungen von Clustern: Cluster, Zigzag Cluster und  Zigzag cluster w/gradient.
 Anschließend erklären wir die Optionen, die ihr zur Darstellung von Clustern habt.
 
-_Die Grafik zeigt exemplarisch 3 Darstellungen von Clustern._
+<img src="https://github.com/user-attachments/assets/fa8c5974-12d7-4360-b560-c452bdc58d5d" alt="A 1000 Channnels_Grafik_Cluster" width="50%" height="auto">
+
+_Exemplarische Grafik zur Darstellung von Clustern_
 
 ---
 
