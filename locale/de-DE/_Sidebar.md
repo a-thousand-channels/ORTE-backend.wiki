@@ -1,19 +1,22 @@
 [[deutsch|Home-de-DE]] | [[english|Home]]
 --
-# **[[Home|Home-de-DE]]**
+# **[[Start|Home-de-DE]]**
 ## 1. Erste Schritte 🗺️
 ### [[Wie erstelle ich eine Karte? 🌎|Wie erstelle ich eine Karte? 🌎-de-DE]]
 ### [[Wie erstelle ich einen Layer? 🗂|Wie erstelle ich einen Layer? 🗂-de-DE]]
 ### [[Wie kann ich einen Ort kartieren? 📍|Wie kann ich einen Ort kartieren? 📍-de-DE]]
 ## 2. Bilder, Audio, Video 💿
+### [[Wie kann ich Bilder hinzufügen? 📷|Wie kann ich Bilder hinzufügen? 📷-de-DE]]
+### [[Wie kann ich Audio hinzufügen? 🎙|Wie kann ich Audio hinzufügen? 🎙-de-DE]]
+### [[Wie kann ich Video hinzufügen? 🎥|Wie kann ich Video hinzufügen? 🎥-de-DE]]
 ## 3. Daten strukturieren 🗃️
-### [[Layer 📑|Layer 📑-de-DE]]
-### [[Annotation / Anmerkung 💬|Annotation / Anmerkung 💬-de-DE]]
-### [[Cluster 🌼|Cluster 🌼-de-DE]]
-### [[Relation / Verbindung ➰|Relation / Verbindung ➰-de-DE]]
+### [[... mit Layern 📑|Layern 📑-de-DE]]
+### [[... mit Clustern 🌼|Clustern 🌼-de-DE]]
+### [[... mit Annotations 💬|Annotations 💬-de-DE]]
+### [[... mit Relations ➰|Relations ➰‐de‐DE]]
 ## 4. Daten Importieren ⬇️
-
+### [[Daten manuell importieren  🪚]]
+### [[Daten importieren mit CSV ⛓️ |Daten importieren mit CSV ⛓️-de-DE]]
+### [[Bilder importieren 🌉]]
 ## 5. Exportieren ⬆️
-### [[Daten exportieren|Daten exportieren-de-DE]]
-
-## --> Handbook (PDF) 
+### [[Daten exportieren 📦 |Daten exportieren 📦-de-DE]]
