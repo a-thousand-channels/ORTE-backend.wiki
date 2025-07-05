@@ -42,8 +42,6 @@ Have fun mapping 🙂🎊
 
 ## 4. How can I import data?
 
-[[Manually import of data 🪚]]
-
 [[Import a CSV database ⛓️]]
 
 [[Import images 🌉]]
