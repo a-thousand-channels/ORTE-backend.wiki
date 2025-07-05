@@ -41,7 +41,7 @@ Unter den Textfeldern auf der rechten Seite gibt es Optionen Bilder einzufügen:
 * Background Image
 * Favicon Image
 
-Wie Du Bilder einfügst, erklären wir unter 2. Bilder, Audio, Video.
+Wie Du Bilder einfügst, erklären wir unter _2. Wie kann ich Medien hinzufügen?_
 
 ❗️Zu den Funktionen auf der linken Seite "Remove Exif Data" und "Rasterize Images" siehe unter Privacy Features.
 
