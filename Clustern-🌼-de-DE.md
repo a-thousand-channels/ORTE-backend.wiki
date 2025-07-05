@@ -40,7 +40,7 @@ Für Zigzag cluster gibt es derzeit 4 Symbole / Icons. Sie generieren sich aus d
 Mit Zigzag clustern arbeiten wir auf der Lacune Map. 
 Dort werden nur die Einträge zu einem Cluster gruppiert,  die einem Layer (und damit einem Thema, einem Bereich, einer Kategorie) farblich zugeordnet sind. Am selben Ort / Place können Einträge aus anderen Layern sein, die farblich oder hier auch in der Form des Markers unterschieden werden. Diese werden dann neben bzw. überlappend als einzelne Marker oder im Fall mehrerer Einträge auch als Cluster angezeigt.
 
-Es folgt ein Screenshot aus der Lacune Map…
+<img src="https://github.com/a-thousand-channels/a1000c-assets/blob/ecdbda3654c4317364bcaa82507ffffebd0265a8/wiki/clusters/Lacune_zigzagcluster.png" alt="Lacune_zigzagcluster.png" width="50%" height="auto">
 
 ---
 
