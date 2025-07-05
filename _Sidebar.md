@@ -1,4 +1,4 @@
-# [[deutsch|Home-de-DE]] | [[english|Home]]
+## [[deutsch|Home-de-DE]] | [[english|Home]]
 
 # [[Home]]
 ## 1. First steps to create a map 🗺️
