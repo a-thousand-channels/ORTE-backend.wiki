@@ -14,11 +14,11 @@ Cluster bilden sich auch, wenn aus der Karte gezoomt wird. Mehrere Orte gruppier
 
 Wenn  in die Karte gezoomt wird, lösen sich die Cluster (oder auch Gruppierungen) wieder auf. Je näher ich an einen Ort zoome – hier gemeint ist eine Region, eine Stadt, eine Straße oder eben auch ein bestimmter Ort bzw. Raum – werden wieder einfache Marker angezeigt. Oder auch Cluster, wenn es für einen Ort – definiert über seine Adresse oder Geo-Daten – mehrere Einträge gibt.
 
+Unter den Funktionen / Einstellungen beim Erstellen oder Hinzufügen einer Karte gibt es den Bereich „Marker display mode“. In einem Dropdown-Menü können aktuell 4 Optionen für die Darstellung von Clustern ausgewählt werden: Cluster, Zigzag cluster, Zigzag cluster w/gradient, Single.
+
 ![Marker_display.png](https://github.com/a-thousand-channels/a1000c-assets/blob/45600323619d9eb438a1ebefdbb9300acdecbe12/wiki/clusters/Marker_display.png)
 
----
-
-Unter den Funktionen / Einstellungen beim Erstellen oder Hinzufügen einer Karte gibt es den Bereich „Marker display mode“. In einem Dropdown-Menü können aktuell 4 Optionen für die Darstellung von Clustern ausgewählt werden: Cluster, Zigzag cluster, Zigzag cluster w/gradient, Single.
+_Screenshot A Thousand Channels: ORTE Backend, Dropdown Menü zur Auswahl der Darstellung von Clustern_
 
 <img src="https://github.com/user-attachments/assets/fa8c5974-12d7-4360-b560-c452bdc58d5d" alt="A 1000 Channnels_Grafik_Cluster" width="50%" height="auto">
 
