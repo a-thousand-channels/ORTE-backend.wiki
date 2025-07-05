@@ -1,3 +1,7 @@
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/e775367e6f38d613203113296b3541ace4e420ee/wiki/Titelbilder/bannerEN/1.firststeps.png)
+
+# How do I create a layer? 🗂
+
 Layers can structure your map thematically, temporally, spatially, e.g. if you tell about different people and their stories or about different time levels, e.g. queer subculture in your city in the 90s, 2000s, etc.
 
 >_❗️It is necessary to create at least one layer for your map. Only then can you create places / points of interest and add further material - pictures, audio, video._
