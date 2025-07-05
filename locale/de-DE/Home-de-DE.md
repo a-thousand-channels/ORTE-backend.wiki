@@ -42,8 +42,6 @@ Viel Spaß beim Mappen 🙂🎊
 
 ## 4. Wie kann ich Daten importieren?
 
-[[Daten manuell importieren  🪚]]
-
 [[Daten importieren mit CSV ⛓️ |Daten importieren mit CSV ⛓️-de-DE]]
 
 [[Bilder importieren 🌉]]
