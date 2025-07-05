@@ -22,7 +22,7 @@ Have fun mapping 🙂🎊
 
 [[How can I map a place? 📍]]
 
-## 2. Pictures, Audio, Video
+## 2. How can I add media?
 
 [[How can I add images? 📷]]
 
@@ -30,17 +30,17 @@ Have fun mapping 🙂🎊
 
 [[How can I add video? 🎥]]
 
-## 3. How can I structure my database
+## 3. How can I structure data …?
 
-[[Layers 📑]]
+[[... with layers 📑]]
 
-[[Annotations 💬]]
+[[... with annotations 💬]]
 
-[[Clusters 🌼]]
+[[... with clusters 🌼]]
 
-[[Relations ➰]]
+[[... with relations ➰]]
 
-## 4. Data Import
+## 4. How can I import data?
 
 [[Manually import of data 🪚]]
 
@@ -48,7 +48,7 @@ Have fun mapping 🙂🎊
 
 [[Import images 🌉]]
 
-## 5. Data Export
+## 5. How can I export data?
 
 [[Data Export]]
 
