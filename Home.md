@@ -42,11 +42,11 @@ Have fun mapping 🙂🎊
 
 ## 4. Data Import
 
-[[Manually import of data ]]
+[[Manually import of data 🪚]]
 
-[[Import a CSV database]]
+[[Import a CSV database ⛓️]]
 
-[[Import images]]
+[[Import images 🌉]]
 
 ## 5. Data Export
 
