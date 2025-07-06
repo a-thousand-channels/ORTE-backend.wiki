@@ -48,7 +48,7 @@ _Screenshot Lacune Map, Zigzag cluster_
 
 **Zigzag cluster w/gradient**
 
-Für Zigzag cluster with gradient experimentieren wir aktuell  mit Farbverläufen , um Cluster zu einem Ort /Place zu visualisieren, dessen Einträge verschiedenen Layern zugeordnet sind. Und damit auch verschiedenen, farblich gekennzeichneten Layern (Themen / Bereichen / Kategorien) im Frontend, also der Ansicht für Besucher*innen der Karte.
+Für Zigzag cluster with gradient experimentieren wir aktuell  mit Farbverläufen , um Cluster zu einem Ort / Place zu visualisieren, dessen Einträge verschiedenen Layern zugeordnet sind. Und damit auch verschiedenen, farblich gekennzeichneten Layern (Themen / Bereichen / Kategorien) im Frontend, also der Ansicht für Besucher*innen der Karte.
 
 Die Option Zigzag Cluster w/gradient ist ein von uns manuell bearbeitetes Experiment mit Farbverlauf und damit (vorerst) feststehend. 
 Dass sich Orte / Places aus verschiedenenen farblich definierten Layern zu einem Cluster gruppieren (und generieren!) und dies farblich auch abbilden und zudem als Gradient die Häufigkeit im jeweiligen Layer darstellen ist NEXT LEVEL (tbc). 
