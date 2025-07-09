@@ -61,6 +61,7 @@ _Screenshot: Eintrag auf "Lacune" mit Button "Siehe auch", Ansicht aus dem Front
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/cef136217f439ed88032ee4be3b13211a2a12a25/wiki/relation/relations_display_menu.gif)
 
+Das GIF zeigt in der Ansicht der Karte "From Gay To Queer", wie Relations angezeigt werden können.
 
 ---
 
