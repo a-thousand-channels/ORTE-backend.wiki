@@ -23,7 +23,7 @@ Für die Karte wurden 2021 in dem Projekt „Intersections und Constellations“
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/0ce642dd6082addd0b74e762649131a9bf92f378/wiki/relation/FGTQ_Screenshot_Relations_01.png" alt="Kartenausschnitt mit farbigen Punkten und Verbindungslinien" width="55%" height="auto">
 
-_Screenshot: Kartenausschnitt aus „From Gay To Queer“ mit Relations_
+_Screenshot: Kartenausschnitt aus „From Gay To Queer“ mit Relations, Ansicht aus dem Frontend_
 
 Angezeigt werden die Verbindungslinien zwischen Einträgen / Orten aus allen Layern.
 
@@ -33,7 +33,7 @@ Im Layer wurden unter den Einstellungen für Relations folgende Optionen ausgew�
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/4b9e171f04dee0aba369925f717b69abfa067d01/wiki/relation/FGTQ_Screenshot_Orte_backend_Layer_relations_01.png" alt="Ansicht im Orte Backend mit Einstellungen für die Darstellung und Farben der Linien" width="80%" height="auto">
 
-_Screenshot: Einstellungen für Relations unter Layer im Orte backend von A Thousand Channels_
+_Screenshot: Einstellungen für Relations unter Layer im A Thousand Channels: ORTE Backend_
 
 Zusätzlich zu den farbigen Verbindungslinien bieten die Einträge Verweise auf weitere Orte und Ereignissen (See also…, Jump to …),, die in dem Eintrag erwähnt werden. Dies können Einträge zu derselben Person sein, aber auch Einträge zu anderen Personen, die von denselben Orten und Ereignissen erzählen.
 
@@ -51,7 +51,7 @@ Auch auf Grund dieser bereits unterschiedlichen visuellen Übersetzungen von Inh
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/9c53cc44bf2d36bb9e57942445caf57e9a0ed8ee/wiki/relation/Lacune_Screenshot_Relations_Siehe%20auch_03.png" alt="Ausschnitt: Eintrag zu Claire Waldoff mit Button zu einem weiteren Eintrag zu Claire Waldoff" width="55%" height="auto">
 
-_Screenshot: Eintrag auf Lacune mit Button "Siehe auch"_
+_Screenshot: Eintrag auf "Lacune" mit Button "Siehe auch", Ansicht aus dem Frontend_
 
 ---
 
