@@ -39,7 +39,7 @@ Zusätzlich zu den farbigen Verbindungslinien bieten die Einträge Verweise auf 
 
 <img width="405" alt="FGTQ_Screenshot_fuer Wiki_Relations_01" src="https://github.com/user-attachments/assets/179e2566-404f-4af0-b34b-4e42cab113d1" />
 
-_Screenshot: Eintrag auf "From Gay To Queer" mit Verweisen_
+_Screenshot: Eintrag auf "From Gay To Queer" mit Verweisen, Ansicht aus dem Frontend_
 
 Auch für die [Lacune Map](https://lacune-map.de/) zu lesbischem* Leben in Hamburg wurden Relations gesetzt. Am Ende eines Beitrages gibt es dann als Button einen Verweis auf einen weiteren Eintrag.
 
