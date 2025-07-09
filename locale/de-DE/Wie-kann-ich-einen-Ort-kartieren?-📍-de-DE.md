@@ -4,7 +4,7 @@
 
 Sobald Du einen Layer angelegt hast, kannst Du beginnen, Orte einzutragen.
 
-🌺 _Als Kartenhintergrund im Backend arbeiten wir mit Open Street Maps und einer Satellitenkarte._
+❗ Als Kartenhintergrund im Backend arbeiten wir mit Open Street Maps, einer Satellitenkarte und einer selbstenwickeltem Karte im dark mode.
 
 Um einen Ort anzulegen, gehst Du links auf den dritten Block mit der Suchlupe. 
 
@@ -14,8 +14,8 @@ Du gibst in das Blanko-Feld den Ort und die Adresse ein und klickst dann auf die
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/1d4e08f3328be25b691c01d13195d8b4086a762a/wiki/orte/Map%20a%20place%20with%20adress%20search.png" alt="Map a place with adress search.png" width="75%" height="auto">
 
-❗️ _Idealerweise wird der Ort, den Du anlegen möchtest, darüber gefunden. Manchmal werden Dir mehrerer Ergebnisse angezeigt, aus denen Du dann wählen  musst, um den Ort zu kartieren._
-_Je genauer Du den Ort über die Adresse – Straße, Hausnummer, Postleitzahl, Stadt – suchen kannst, desto exakter ist (in der Regel ;) das Ergebnis._
+❗️ Idealerweise wird der Ort, den Du anlegen möchtest, darüber gefunden. Manchmal werden Dir mehrerer Ergebnisse angezeigt, aus denen Du dann wählen  musst, um den Ort zu kartieren._
+_Je genauer Du den Ort über die Adresse – Straße, Hausnummer, Postleitzahl, Stadt – suchen kannst, desto exakter ist (in der Regel ;) das Ergebnis.
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/1d4e08f3328be25b691c01d13195d8b4086a762a/wiki/orte/Map%20a%20place%20on%20the%20Map.png" alt="Map a place on the Map.png" width="75%" height="auto">
 
