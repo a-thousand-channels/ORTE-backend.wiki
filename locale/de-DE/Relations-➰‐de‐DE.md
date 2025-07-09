@@ -93,4 +93,3 @@ In beiden Fällen können über den Button + New Relation neue Relations angeleg
 
 Das GIF zeigt in der Ansicht der Karte "From Gay To Queer" das Hinzufügen von Relations über die Orte-Übersicht eines Layers.
 Über List of all relations (oben rechts) werden alle Relations im Layer angezeigt. Mit dem Button + New Relation wird eine neue Verbindung zwischen zwei Orten angelegt.
-
