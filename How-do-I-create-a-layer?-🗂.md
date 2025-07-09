@@ -28,10 +28,9 @@ In addition, you can enter text for a teaser if the text in the description is l
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/90d59a97bd22615654721352653586b5a7b823b9/wiki/layer/New%20layer%201.png" alt="New layer 1.png" width="70%" height="auto">
 
 
-_❗️As when creating the map, it is also necessary to enter a title when creating a layer, otherwise you will get an error message._
+❗️As when creating the map, it is also necessary to enter a title when creating a layer, otherwise you will get an error message.
 
-_❗️Again, you have the option of using the Publish button to keep the layer on the map invisible or to publish it._
-
+❗️Again, you have the option of using the Publish button to keep the layer on the map invisible or to publish it._
 Below the text fields on the right side there are options to insert images:
 * Image
 * Background Image
@@ -39,7 +38,7 @@ Below the text fields on the right side there are options to insert images:
 
 How to insert images is explained under 2. images, audio, video.
 
-_❗️For the functions on the left "Remove Exif Data" and "Rasterize Images" see Privacy Features._
+❗️For the functions on the left "Remove Exif Data" and "Rasterize Images" see Privacy Features.
 
 You are automatically assigned a colour - 'Marker Color'. The places you create are displayed with this colour. <br>
 On the right-hand side, other colours are suggested as alternatives from which you can choose. 
