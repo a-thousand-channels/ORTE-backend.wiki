@@ -22,8 +22,8 @@ Anmerkungen können eine gute Funktion sein, um verschiedene Perspektiven auf un
 ---
 **Wie kann ich Annotations zu einem Ort einfügen?**
 
-Annotations können über das Popup Fenster eines Ortes angesehen werden (mit einen kleinen Quote Symbol 💬markiert). Über den Button "+ Add another annotation" können weitere Anmerkungen / Annotations eingefügt werden. 
-
+Annotations können über das Popup Fenster eines Ortes eingegeben werden. Über den Marker eines Ortes wird ein Popup Fenster geöffnet. Mit Anklicken wird das Bearbeitungsfenster für den Ort / Eintrag geöffnet.
+Bereits vorhandene Anmerkungen sind mit einen kleinen Quote Symbol 💬 markiert und können mit dem Edit-Stift bearbeitet werden. Über den Button "+ Add another annotation" können weitere Anmerkungen / Annotations eingefügt werden.
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/417e6981e7a6ebe5934ed6b685077f5a9f5aa25c/wiki/annotation/Add%20annotation_Ort.gif)
 
@@ -31,3 +31,5 @@ Annotations können über das Popup Fenster eines Ortes angesehen werden (mit ei
 ❗Auf der Karte gibt es bereits viele Einträge und du weißt nicht genau, wo der Punkt auf der Karte ist, den du gerade suchst? Dann kann es hilfreich sein, über die Ansicht aller Orte durch die Einträge zu scrollen, um schneller einen spezifischen Ort zu finden.
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/417e6981e7a6ebe5934ed6b685077f5a9f5aa25c/wiki/annotation/Annotations%20Places_Menu.gif)
+
+Die GIFs zeigen Ansichten aus der Karte „From Gay To Queer“ zum Einfügen von Annotations über das Popup Fenster oder die Ansicht aller Orte in einem Layer.
