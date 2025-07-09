@@ -13,8 +13,6 @@ Um einen ersten Layer anzulegen, klicke auf den Button '+ Create a layer for thi
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/main/wiki/layer/Bildschirmfoto%202022-02-16%20um%2019.13.57.png)
 
----
-
 Um weitere Layer anzulegen, musst Du nur noch rechts auf das Plus-Zeichen ('+') gehen.
 
 ---
