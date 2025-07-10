@@ -1,4 +1,4 @@
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/4.datenimportieren.png)
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/ecdbda3654c4317364bcaa82507ffffebd0265a8/wiki/Titelbilder/bannerEN/5.exportdata.png)
 
 # Import data with CSV ⛓️
 This function can be used to import structured data that describes individual locations and is available in CSV format [https://en.wikipedia.org/wiki/CSV_(file format)](https://en.wikipedia.org/wiki/Comma-separated_values).
