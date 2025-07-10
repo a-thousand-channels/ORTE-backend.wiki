@@ -42,7 +42,7 @@ Have fun mapping 🙂🎊
 
 ## 4. How can I import data?
 
-[[Import a CSV database ⛓️]]
+[[Import data with CSV ⛓️]]
 
 [[Import images 🌉]]
 
