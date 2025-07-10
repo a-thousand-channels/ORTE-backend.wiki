@@ -1,4 +1,4 @@
-![](https://github.com/a-thousand-channels/a1000c-assets/blob/ecdbda3654c4317364bcaa82507ffffebd0265a8/wiki/Titelbilder/bannerEN/2.media.png)
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/ecdbda3654c4317364bcaa82507ffffebd0265a8/wiki/Titelbilder/bannerEN/1.firststeps.png)
 # How can I map a place? 📍
 
 As soon as you have created a layer, you can start adding Places.
