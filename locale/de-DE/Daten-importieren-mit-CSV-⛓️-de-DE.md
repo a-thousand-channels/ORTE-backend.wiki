@@ -1,24 +1,23 @@
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/d5244e8c2fe00f2dc6a87342e03064bb1fe695cf/wiki/Titelbilder/4.datenimportieren.png)
 
 # Daten importieren mit CSV ⛓️
-Mit dieser Funktion können strukturierte Daten, die einzelne Orte beschreiben und im CSV-Format https://de.wikipedia.org/wiki/CSV_(Dateiformat) vorliegen, importiert werden. 
+Mit dieser Funktion können strukturierte Daten, die einzelne Orte beschreiben und im [CSV-Format](https://de.wikipedia.org/wiki/CSV_(Dateiformat))  vorliegen, importiert werden. 
 
 Die Importfunktion für unser Backend kann sowohl für den Import neuer Daten, als auch für die Aktualisierung bestehender Daten genutzt werden.
 
 ❗️CSV kann genutzt werden, wenn ihr Daten mit einer Tabelle organisiert habt, etwa mit LibreOffice, MS Office oder Apple Numbers. Diese Programme bieten eine mehr oder weniger komfortable Exportfunktion in das CSV Dateiformat. 
 
-
 Diese Daten können für eine bestimmte Karten-Ebene („layer“) importiert werden, oder für eine ganze Karte. Da jeder Ort in der Karte einem Layer zugeordnet sein muss, ist es sinnvoll, in der CSV-Datei als eigene Spalte einen passenden Layer anzugeben, etwa durch die Angabe der ID („1“) oder des Slug („layername“) des Layers. 
 
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/1fac48f52e12ce53e8cc2fe5e58e23a71d3fe648/wiki/import/import%20button%20map%20%26%20layer%20.jpg)
 
-❗️Andernfalls wird der Importer Euch fragen, welchem Layer alle Orte der Datei zugeordnet werden sollen. Bevor ihr mit dem import eurer Daten beginnt, muss aus diesen Grund mindesten ein Layer bereits in der Karte angelegt sein.
+❗️Andernfalls wird der Importer Euch fragen, welchem Layer alle Orte der Datei zugeordnet werden sollen. Bevor ihr mit dem Import eurer Daten beginnt, muss aus diesen Grund mindesten ein Layer bereits in der Karte angelegt sein.
 
 ❗️ Die Tabelle muss je Eintrag folgende Mindestangaben enthalten: Titel des Eintrags („title“), Geokoordinaten mit Längengrad („lat“) und Breitengrad („lon“) jeweils als eigenes Feld.
 
 ❗️ Die Spalten müssen jeweils einen Kopfzeile (eine Beschriftung oder Header) haben.
 
-❗️ Das Format der CSV Datei muss UTF-8 sein, und kann als Trennzeichen Komma, Semikolon oder Tab habem.
+❗️ Das Format der CSV Datei muss UTF-8 sein, und kann als Trennzeichen Komma, Semikolon oder Tab haben.
 
 
 
@@ -62,7 +61,9 @@ In allen Schritten des Imports wird die Gültigkeit der Daten bzw. deren Importi
 
 
 ## ...was nicht geht
-Mit der Import-Funktion ist es derzeit nicht möglich mehrere Bilder oder Audiodateien und deren Zuordnung zu Orten zu importieren. Ebenfalls ist es nicht möglich Annotationen oder Relationen zu importieren. Wenn ihr diese Funktionen vermisst, gebt uns Bescheid, und wir überlegen gemeinsam was zu tun wäre. Vielleicht habt ihr auch selber Kapazitäten, diese Features dazu zu bauen.
+Mit der Import-Funktion ist es derzeit nicht möglich mehrere Bilder oder Audiodateien und deren Zuordnung zu Orten zu importieren. Ebenfalls ist es nicht möglich Annotationen oder Relationen zu importieren. Wenn ihr diese Funktionen vermisst, gebt uns Bescheid, und wir überlegen gemeinsam was zu tun wäre. 
+
+Vielleicht habt ihr auch selber Kapazitäten, diese Features dazu zu bauen, Euch an der Entwicklung zu beteiligen oder sie zu sponsoren? [Meldet Euch bei uns.](https://www.a-thousand-channels.xyz/#kontakt-)
 
 
 
