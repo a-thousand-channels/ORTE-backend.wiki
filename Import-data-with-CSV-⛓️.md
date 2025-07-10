@@ -1,6 +1,6 @@
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/ecdbda3654c4317364bcaa82507ffffebd0265a8/wiki/Titelbilder/bannerEN/4.importdata.png)
-
 # Import data with CSV ⛓️
+
 This function can be used to import structured data that describes individual locations and is available in CSV format [https://en.wikipedia.org/wiki/CSV_(file format)](https://en.wikipedia.org/wiki/Comma-separated_values).
 
 The import function for our backend can be used both for importing new data and for updating existing data.
