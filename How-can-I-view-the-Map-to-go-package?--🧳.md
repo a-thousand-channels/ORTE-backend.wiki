@@ -1,4 +1,5 @@
-# View your map locally
+![](https://github.com/a-thousand-channels/a1000c-assets/blob/ecdbda3654c4317364bcaa82507ffffebd0265a8/wiki/Titelbilder/bannerEN/5.exportdata.png)
+# View your map locally 🧳
 
 Once you have grabbed your Map to go package from the ORTE Backend, you can deploy the static pages in the package to a webserver.
 
