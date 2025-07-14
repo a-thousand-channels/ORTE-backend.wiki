@@ -20,5 +20,3 @@
 ## 5. How can I export data? ⬆️
 ### [[Data Export]]
 ### [[How can I view the Map to go package?  🧳]]
-
-## --> Handout (PDF) 
