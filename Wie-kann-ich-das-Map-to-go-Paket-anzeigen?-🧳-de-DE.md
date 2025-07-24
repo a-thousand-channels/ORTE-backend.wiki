@@ -1,5 +1,5 @@
 ![](https://github.com/a-thousand-channels/a1000c-assets/blob/ecdbda3654c4317364bcaa82507ffffebd0265a8/wiki/Titelbilder/bannerEN/5.exportdata.png)
-# Ihre Karte lokal Aufrufen 🧳
+# Deine Karte lokal Aufrufen 🧳
 
 Sobald du deinen Map to go Paket aus dem ORTE-Backend geholt hast, kannst du die statischen Seiten des Pakets auf einem Webserver deployen.
 
