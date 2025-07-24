@@ -3,7 +3,7 @@
 
 Once you have grabbed your Map to go package from the ORTE Backend, you can deploy the static pages in the package to a webserver.
 
-🌺 _To inspect the map, you could that also on your computer._
+🌺 _To inspect the map, you could do that also on your computer._
 
 ## View on your Mac OS computer
 
