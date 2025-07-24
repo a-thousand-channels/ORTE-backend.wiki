@@ -49,3 +49,5 @@ Viel Spaß beim Mappen 🙂🎊
 ## 5. Wie kann ich Daten exportieren?
 
 [[Daten exportieren 📦 |Daten exportieren 📦-de-DE]]
+
+[[Wie kann ich das Map to go Paket anzeigen? 🧳 |Wie kann ich das Map to go Paket anzeigen? 🧳-de-DE]]
