@@ -3,7 +3,9 @@
 
 Sobald du Dein Map to go Paket aus dem ORTE-Backend geholt hast, kannst du die statischen Seiten des Pakets auf einem Webserver deployen.
 
-🌺 Um die Karte zu überprüfen, kann das direkt auf deinem Computer erfolgen.
+🌺 Um Dir die Karte anzusehen und zu überprüfen, kann das direkt auf deinem Computer erfolgen.
+
+---
 
 ## Ansicht mit Mac OS
 
