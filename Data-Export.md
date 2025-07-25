@@ -11,6 +11,8 @@ All options can be found at the bottom right of the web view when you call up yo
 
 <img src="https://github.com/a-thousand-channels/a1000c-assets/blob/7f337f4386b23fff37cee2efa770d597503950b2/wiki/export/Export.png" alt="Export.png" width="75%" height="auto">
 
+_Screenshot A Thousand Channels: ORTE Backend,Selection of possible export formats_
 
 ❗️To be able to see and use all options, you must have created at least one layer with at least one entry.
-If the map is opened up without layers and entries, only JSON will be shown as an option.
+
+❗️If the map is opened up without layers and entries, only JSON will be shown as an option.
