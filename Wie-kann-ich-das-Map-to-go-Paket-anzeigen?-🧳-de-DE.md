@@ -9,7 +9,7 @@ Sobald du Dein Map to go Paket aus dem ORTE-Backend geholt hast, kannst du die s
 
 ## Ansicht mit Mac OS
 
-Bei Mac OS wären die Schritte wie folgt:
+Bei Mac OS sind die Schritte wie folgt:
 
 * Lade die Zip-Datei 📦️ herunter.
 
