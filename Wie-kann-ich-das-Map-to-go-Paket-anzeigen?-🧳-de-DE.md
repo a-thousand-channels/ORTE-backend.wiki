@@ -5,9 +5,9 @@ Sobald du Dein Map to go Paket aus dem ORTE-Backend geholt hast, kannst du die s
 
 🌺 Um Dir die Karte anzusehen und zu überprüfen, kann das direkt auf deinem Computer erfolgen.
 
----
+--
 
-## Ansicht mit Mac OS
+# Ansicht mit Mac OS
 
 Bei Mac OS wären die Schritte wie folgt:
 
